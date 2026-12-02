@@ -98,6 +98,37 @@ for digital ethics that is enforceable across Catholic institutional boundaries 
 
 ---
 
+## The Rome Call's Six Principles in This Architecture
+
+The CDCF manifesto adopts the "algor-ethical" vision of the _Rome Call for AI Ethics_ and its six principles.[^11] The Rome Call defines "algor-ethics" as "the ethical use of AI
+as defined by the following principles":[^5]
+
+- **Transparency:** "in principle, AI systems must be explainable";
+- **Inclusion:** "the needs of all human beings must be taken into consideration so that everyone can benefit and all individuals can be offered the best possible conditions to
+  express themselves and develop";
+- **Responsibility:** "those who design and deploy the use of AI must proceed with responsibility and transparency";
+- **Impartiality:** "do not create or act according to bias, thus safeguarding fairness and human dignity";
+- **Reliability:** "AI systems must be able to work reliably";
+- **Security and privacy:** "AI systems must work securely and respect the privacy of users."
+
+Principles of this kind are what governance-as-code is for: each can be turned into evidence a project must supply and a check a gate can run. The table below maps each principle
+to the [CDCF Project Vetting Criteria](../project-governance/project-vetting-criteria.md) as they stand in v0.2, to where this architecture would enforce it, and to what the
+criteria do not yet require.
+
+| Rome Call principle      | Vetting criteria (v0.2)                                                                                                       | Enforced in the architecture                                                                      | Not yet explicit in the criteria                                                                                        |
+| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------- |
+| **Transparency**         | C3 (scope and operation; AI extension: training data, which decisions are autonomous); C2 (who decided, through what process) | Gate decision artifact records evidence and rationale; audit trail of every decision              | Explanation of individual outputs to the people they affect, not only documentation of the system                       |
+| **Inclusion**            | C5 (vulnerable populations); C1 (service to the universal Church); C8 (deployable at every level of ecclesial authority)      | Schema conditions for the populations a deployment serves                                         | Accessibility requirements (for example, a stated WCAG level)                                                           |
+| **Responsibility**       | C2 (named accountable human); C6 (decision authority, escalation, appeal); C8 (named maintainers)                             | Named owner on every gate decision; escalation and human review triggers as executable conditions | —                                                                                                                       |
+| **Impartiality**         | C5 AI extension (subgroup performance analysis); C3 AI extension (known distributional limitations of training data)          | Subgroup performance thresholds as gate conditions, re-run on every model or data change          | Bias _mitigation_, not only analysis; bias review for non-AI tools that rank or allocate                                |
+| **Reliability**          | C4 (independent validation); C8 (maintenance and vulnerability response)                                                      | Validation and conformance checks in CI/CD; gates re-run on every release                         | Monitoring after deployment, and re-validation when an underlying model changes                                         |
+| **Security and privacy** | C7 (data stewardship by data type); C8 (vulnerability response)                                                               | Data-domain restrictions in the schema; admission controls on what a deployment may access        | Security practices at Gate 1 (disclosure policy, dependency hygiene); privacy obligations beyond the U.S. regimes in C7 |
+
+Every principle has some foothold in the current criteria, but Impartiality, Reliability, and Security and privacy are reached only indirectly, through criteria written for other
+purposes. Naming the six principles in the criteria, and closing the gaps in the last column, would let a reviewer, and eventually a gate, check each principle directly.
+
+---
+
 ## The Three-Layer Stack
 
 A mature governance-as-code architecture for Catholic technology deployment operates across three layers, each serving a distinct institutional function.
@@ -266,8 +297,8 @@ self-attestation to architectural verification.
     https://www.usccb.org/resources/joint-letter-artificial-intelligence-principles-and-priorities.
 
 [^5]:
-    Pope Francis, "Address at the Signing of the Rome Call for AI Ethics," Vatican City, February 28, 2020,
-    https://www.vatican.va/content/francesco/en/speeches/2020/february/documents/papa-francesco_20200228_eticaartificiale.html.
+    Pontifical Academy for Life, Microsoft, IBM, FAO, and Italian Ministry of Innovation, _Rome Call for AI Ethics_, Rome, February 28, 2020,
+    https://www.romecall.org/wp-content/uploads/2022/03/RomeCall_Paper_web.pdf.
 
 [^6]:
     _Code of Canon Law_, Canon 1609 (Vatican City: Libreria Editrice Vaticana, 1983),
@@ -286,3 +317,5 @@ self-attestation to architectural verification.
 [^10]:
     European Parliament and Council of the European Union, _Regulation (EU) 2024/1689 of the European Parliament and of the Council Laying Down Harmonised Rules on Artificial
     Intelligence (Artificial Intelligence Act)_, Official Journal of the European Union, August 12, 2024, https://artificialintelligenceact.eu.
+
+[^11]: Catholic Digital Commons Foundation, _Manifesto_, "Theology driving Technology," https://catholicdigitalcommons.org/about/manifesto.
