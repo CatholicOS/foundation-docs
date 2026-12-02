@@ -12,8 +12,8 @@ This document provides a shared vocabulary for the Catholic Digital Commons Foun
 - **Contributor:** Anyone who provides input, code, or documentation to a CDCF project.
 - **Affiliate:** An individual, organization, or ecclesial entity that the Foundation recognizes as contributing to its mission (bylaws Art. III §2). Affiliates have no voting
   rights. Dioceses, schools, health systems, and the partners defined below may all be Affiliates.
-- **Member:** The Foundation has no members with voting rights unless the Board creates a voting membership (bylaws Art. III §1). Institutions that support the CDCF are
-  Affiliates, not members.
+- **Member:** The Foundation has no members with voting rights unless the Board creates a voting membership (bylaws Art. III §1). Institutions that support the CDCF may be
+  recognized as Affiliates; they are not members.
 
 ## Partners and Collaboration
 

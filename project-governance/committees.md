@@ -47,8 +47,8 @@ Three of the Foundation's five chartered purposes (bylaws Art. I §2) are collab
 
 Partners are not a governance tier: they do not review or approve projects through this structure. They take part in the CDCF's work in three main ways:
 
-- **Standards.** Ecclesial partners, academic experts, and learned societies sit on [standards committees](../standards/committees.md#composition), so that standards for
-  ecclesiastical data are developed with the institutions authoritative for each domain.
+- **Standards.** Each [standards committee](../standards/committees.md#composition), once formed, includes representatives of the Church institutions authoritative for its
+  domain and academic experts, and learned societies are invited to propose members, so that standards for ecclesiastical data are developed with those who govern and study it.
 - **Projects.** Partners may propose, sponsor, or contribute to CDCF projects, and their scholars may serve as reviewers or advisors where their expertise is needed.
 - **Recognition.** Partners may be recognized as Affiliates of the Foundation (bylaws Art. III §2).
 
