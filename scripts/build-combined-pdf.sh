@@ -44,6 +44,7 @@ done
 
 echo "Building combined standalone HTML..."
 LINK_MODE=combined pandoc "$COMBINED" \
+  --metadata pagetitle="CDCF Governance Documentation" \
   --standalone --embed-resources \
   --lua-filter=scripts/fix-internal-links.lua \
   --css scripts/docs-print.css \
