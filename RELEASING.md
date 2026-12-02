@@ -97,7 +97,8 @@ auto-increment the version tag.
   sidebar linking to the other documents.
 - `npm run build:pdf` (`scripts/build-combined-pdf.sh`) -- concatenates all
   documents into a single Markdown file, converts to standalone HTML, then
-  renders a paginated PDF using `pagedjs-cli`.
+  renders a paginated PDF with `scripts/render-pdf.mjs` (the Paged.js
+  polyfill in headless Chrome, driven by `puppeteer-core`).
 
 Both scripts use `scripts/docs-print.css` for styling and
 `scripts/fix-internal-links.lua` for link rewriting.
@@ -116,12 +117,13 @@ You can build artifacts locally without deploying:
 ```bash
 npm install            # first time only
 npm run build:html     # dist/*.html
-npm run build:pdf      # dist/cdcf-governance-docs.pdf (requires pagedjs-cli)
+npm run build:pdf      # dist/cdcf-governance-docs.pdf (requires Chrome)
 ```
 
 The PDF build requires Google Chrome or Chromium installed locally
-(`pagedjs-cli` uses it for rendering). Set `PUPPETEER_EXECUTABLE_PATH` if
-the binary is not in the default location.
+(`puppeteer-core` does not download a browser). Set
+`PUPPETEER_EXECUTABLE_PATH` if Chrome stable is not installed in its
+default location.
 
 ## Document inventory
 

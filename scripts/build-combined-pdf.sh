@@ -52,9 +52,9 @@ LINK_MODE=combined pandoc "$COMBINED" \
   -o "$DIST/cdcf-governance-docs-standalone.html"
 
 echo "Building combined PDF..."
-pagedjs-cli --browserArgs='--no-sandbox' \
+node scripts/render-pdf.mjs \
   "$DIST/cdcf-governance-docs-standalone.html" \
-  -o "$DIST/cdcf-governance-docs.pdf"
+  "$DIST/cdcf-governance-docs.pdf"
 
 rm -f "$COMBINED"
 echo "Done: $DIST/cdcf-governance-docs.pdf"
