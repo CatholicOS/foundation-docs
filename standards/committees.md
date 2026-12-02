@@ -7,7 +7,8 @@ reference data for the realities of Catholic life (liturgical celebrations, eccl
 define them, such as identifier schemes and data schemas. Each data repository or standard is developed by a **working group** of the CETF, composed of members with the domain
 expertise necessary to ensure that it faithfully and accurately represents the Catholic realities it encodes.
 
-The CETF and its working groups operate under the authority of the CDCF and in filial submission to the Church hierarchy. Their work is a service to the Church, not an independent
+The CETF and its working groups operate under the authority of the CDCF. The data they curate (liturgical, canonical, scriptural, theological, and historical) falls under the
+jurisdiction of the competent Church authority, and with respect to that data they operate in filial submission to it. Their work is a service to the Church, not an independent
 exercise of authority.
 
 ### A separate track from project review
