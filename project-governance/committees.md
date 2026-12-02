@@ -33,3 +33,25 @@ The CDCF is an open commons. The community includes:
 - **Contributors:** Individuals and institutions that contribute code, documentation, or expertise.
 - **Users:** Parishes, dioceses, and Catholic organizations that deploy CDCF-vetted tools.
 - **Advisors:** Bishops, theologians, and experts who provide guidance on mission and canonical alignment.
+- **Partners:** Church institutions, Catholic universities and ecclesiastical faculties, and Catholic learned societies that collaborate with the CDCF (see below).
+
+## 5. Partnerships
+
+Three of the Foundation's five chartered purposes (bylaws Art. I §2) are collaborations rather than project governance:
+
+- **Ecclesial collaboration** with the Holy See, Vatican Dicasteries, Bishops' Conferences, dioceses, and other ecclesial institutions, in the organization, structuring,
+  preservation, and ethical use of ecclesiastical data (liturgical, scriptural, canonical, theological, and historical resources).
+- **Academic collaboration** with Catholic universities and ecclesiastical faculties, through research coordination, data standards, academic advisory roles, joint initiatives,
+  and educational programming.
+- **Collaboration with Catholic associations and learned societies**, fostering interdisciplinary exchange between theology, pastoral practice, and technology.
+
+Partners are not a governance tier: they do not review or approve projects through this structure. They take part in the CDCF's work in three main ways:
+
+- **Standards.** Ecclesial partners, academic experts, and learned societies sit on [standards committees](../standards/committees.md#composition), so that standards for
+  ecclesiastical data are developed with the institutions authoritative for each domain.
+- **Projects.** Partners may propose, sponsor, or contribute to CDCF projects, and their scholars may serve as reviewers or advisors where their expertise is needed.
+- **Recognition.** Partners may be recognized as Affiliates of the Foundation (bylaws Art. III §2).
+
+The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties, and
+scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). In every
+collaboration, the Board must ensure that the partners' autonomy and authority are respected (Art. IV §3).
