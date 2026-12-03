@@ -19,6 +19,8 @@ A project accepted into incubation becomes an official CDCF candidate.
 - **Entrance Criteria:** Satisfies Criterion 1 (Mission Alignment) and demonstrates a plan for satisfying Criteria 2-6.
 - **Objective:** Build toward Graduation by satisfying all Gate 1 and Gate 2 criteria.
 - **Mentorship:** Incubating projects may be assigned mentors to guide them through the CDCF's governance and technical standards.
+- **Contributor agreements:** From incubation onward, maintainers, and contributors whose work is merged, sign the CDCF
+  [Contributor License Agreement](./project-types.md#key-characteristics).
 
 ## 3. Graduation (Gate 2)
 
@@ -26,6 +28,9 @@ A project graduates to active CDCF status when it has demonstrated operational r
 
 - **Entrance Criteria:** Satisfies all 8 CDCF Project Vetting Criteria.
 - **Status:** Recognised as a mature, "active" CDCF project. It is considered ready for wide-scale deployment across Catholic institutions.
+- **Custody:** Before graduation, every maintainer has a signed CLA on file, the holders of the existing codebase have signed the project grant, and the project's name and marks
+  are assigned to the CDCF. The authors keep their copyright; the CDCF holds the project in custody (see [Project Types](./project-types.md#key-characteristics)).
+- **Maintainers:** The project's maintainers form its PMC and are recognized as Affiliates of the Foundation.
 
 ## 4. Active Status
 
