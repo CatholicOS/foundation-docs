@@ -13,14 +13,15 @@
 1. [The Core Argument](#the-core-argument)
 2. [What Governance-as-Code Is](#what-governance-as-code-is)
 3. [Why Catholic Institutions Need It](#why-catholic-institutions-need-it)
-4. [The Three-Layer Stack](#the-three-layer-stack)
-5. [The Gate Decision as Primary Artifact](#the-gate-decision-as-primary-artifact)
-6. [Application to AI Deployment](#application-to-ai-deployment)
-7. [Application to Standards Compliance](#application-to-standards-compliance)
-8. [Honest Assessment of Institutional Readiness](#honest-assessment-of-institutional-readiness)
-9. [What Catholic Institutions Can Do Now](#what-catholic-institutions-can-do-now)
-10. [Relationship to the CDCF](#relationship-to-the-cdcf)
-11. [Bibliography](#bibliography)
+4. [The Rome Call's Six Principles in This Architecture](#the-rome-calls-six-principles-in-this-architecture)
+5. [The Three-Layer Stack](#the-three-layer-stack)
+6. [The Gate Decision as Primary Artifact](#the-gate-decision-as-primary-artifact)
+7. [Application to AI Deployment](#application-to-ai-deployment)
+8. [Application to Standards Compliance](#application-to-standards-compliance)
+9. [Honest Assessment of Institutional Readiness](#honest-assessment-of-institutional-readiness)
+10. [What Catholic Institutions Can Do Now](#what-catholic-institutions-can-do-now)
+11. [Relationship to the CDCF](#relationship-to-the-cdcf)
+12. [Bibliography](#bibliography)
 
 ---
 
@@ -115,14 +116,14 @@ Principles of this kind are what governance-as-code is for: each can be turned i
 to the [CDCF Project Vetting Criteria](../project-governance/project-vetting-criteria.md) as they stand in v0.2, to where this architecture would enforce it, and to what the
 criteria do not yet require.
 
-| Rome Call principle      | Vetting criteria (v0.2)                                                                                                       | Enforced in the architecture                                                                      | Not yet explicit in the criteria                                                                                        |
-| :----------------------- | :---------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :---------------------------------------------------------------------------------------------------------------------- |
-| **Transparency**         | C3 (scope and operation; AI extension: training data, which decisions are autonomous); C2 (who decided, through what process) | Gate decision artifact records evidence and rationale; audit trail of every decision              | Explanation of individual outputs to the people they affect, not only documentation of the system                       |
-| **Inclusion**            | C5 (vulnerable populations); C1 (service to the universal Church); C8 (deployable at every level of ecclesial authority)      | Schema conditions for the populations a deployment serves                                         | Accessibility requirements (for example, a stated WCAG level)                                                           |
-| **Responsibility**       | C2 (named accountable human); C6 (decision authority, escalation, appeal); C8 (named maintainers)                             | Named owner on every gate decision; escalation and human review triggers as executable conditions | —                                                                                                                       |
-| **Impartiality**         | C5 AI extension (subgroup performance analysis); C3 AI extension (known distributional limitations of training data)          | Subgroup performance thresholds as gate conditions, re-run on every model or data change          | Bias _mitigation_, not only analysis; bias review for non-AI tools that rank or allocate                                |
-| **Reliability**          | C4 (independent validation); C8 (maintenance and vulnerability response)                                                      | Validation and conformance checks in CI/CD; gates re-run on every release                         | Monitoring after deployment, and re-validation when an underlying model changes                                         |
-| **Security and privacy** | C7 (data stewardship by data type); C8 (vulnerability response)                                                               | Data-domain restrictions in the schema; admission controls on what a deployment may access        | Security practices at Gate 1 (disclosure policy, dependency hygiene); privacy obligations beyond the U.S. regimes in C7 |
+| Rome Call principle      | Vetting criteria (v0.2)                                                                                                                                              | Enforced in the architecture                                                                      | Not yet explicit in the criteria                                                                                                 |
+| :----------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------- |
+| **Transparency**         | C3 (scope and operation; AI extension: training data, which decisions are autonomous); C2 (who decided, through what process)                                        | Gate decision artifact records evidence and rationale; audit trail of every decision              | Explanation of individual outputs to the people they affect, not only documentation of the system                                |
+| **Inclusion**            | C5 (vulnerable populations); C1 (service to the universal Church); C8 (deployable at the appropriate level of ecclesial authority)                                   | Schema conditions for the populations a deployment serves                                         | Accessibility requirements (for example, a stated WCAG level)                                                                    |
+| **Responsibility**       | C2 (named accountable human); C6 (decision authority, escalation, appeal); C8 (named maintainers)                                                                    | Named owner on every gate decision; escalation and human review triggers as executable conditions | —                                                                                                                                |
+| **Impartiality**         | C5 AI extension (subgroup performance analysis, or an acknowledged gap with a plan to close it); C3 AI extension (known distributional limitations of training data) | Subgroup performance thresholds as gate conditions, re-run on every model or data change          | Completed analysis before approval, and bias _mitigation_, not only analysis; bias review for non-AI tools that rank or allocate |
+| **Reliability**          | C4 (independent validation); C8 (maintenance and vulnerability response)                                                                                             | Validation and conformance checks in CI/CD; gates re-run on every release                         | Monitoring after deployment, and re-validation when an underlying model changes                                                  |
+| **Security and privacy** | C7 (data stewardship by data type); C8 (vulnerability response)                                                                                                      | Data-domain restrictions in the schema; admission controls on what a deployment may access        | Security practices at Gate 1 (disclosure policy, dependency hygiene); privacy obligations beyond the U.S. regimes in C7          |
 
 Every principle has some foothold in the current criteria, but Impartiality, Reliability, and Security and privacy are reached only indirectly, through criteria written for other
 purposes. Naming the six principles in the criteria, and closing the gaps in the last column, would let a reviewer, and eventually a gate, check each principle directly.
