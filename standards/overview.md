@@ -43,8 +43,8 @@ implement the standards.
 ## Proposed standards
 
 The CDCF has begun proposing standards in areas where the need for interoperability is most immediate. The following are **initial proposals** — preliminary work intended to seed
-the conversation and provide a starting point. Each proposal is developed by a working group of the [Catholic Engineering Task Force](./committees.md) (CETF), which reviews, refines,
-and formally approves it through the CETF process. Data repositories and standards follow that process, not the project lifecycle and vetting criteria.
+the conversation and provide a starting point. Each proposal is reviewed and refined by a working group of the [Catholic Engineering Task Force](./committees.md) (CETF). The CETF itself,
+acting under authorization from the Board, approves each release. Data repositories and standards follow this CETF process, not the project lifecycle and vetting criteria.
 
 | Standard                                                        | Repository                                                  | Status   | Description                                                                                                                                                                                                                                     |
 | :-------------------------------------------------------------- | :---------------------------------------------------------- | :------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
