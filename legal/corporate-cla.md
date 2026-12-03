@@ -36,7 +36,8 @@ entity making a Contribution and all other entities that control, are controlled
 the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii)
 ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
 
-**"Contribution"** means the code, documentation, data, or other original works of authorship expressly identified in Schedule B, as well as any original work of authorship,
+**"Contribution"** means the code, documentation, data, or other original works of authorship expressly identified in Schedule B of this Agreement as signed by You, which are
+Contributions upon Your signature without any further Submission, as well as any original work of authorship,
 including any modifications or additions to an existing work, that is intentionally Submitted by You to the Foundation for inclusion in, or documentation of, any of the projects,
 data repositories, or technical standards stewarded by the Foundation (the **"Work"**).
 
@@ -74,8 +75,8 @@ In holding Your Contributions in custody, the Foundation commits:
 1. You represent that You are legally entitled to grant the above licenses. If You are an ecclesiastical juridic person, You further represent that any permission required by
    canon law or by Your statutes for granting these licenses has been obtained.
 2. You represent that each employee or volunteer designated on Schedule A (or in a subsequent written modification to that Schedule) is authorized to Submit Contributions on behalf
-   of the Corporation, and that each of them certifies each Contribution under the Developer Certificate of Origin 1.1, reproduced unchanged in Appendix 1, by signing off each
-   commit (`git commit --signoff`).
+   of the Corporation, and that each of them certifies each of their own Contributions under the Developer Certificate of Origin 1.1, reproduced unchanged in Appendix 1, by
+   signing off each commit that they submit (`git commit --signoff`).
 3. You represent that each of Your Contributions is Your original creation (see section 7 for submissions on behalf of others).
 
 ## 6. Support and warranty

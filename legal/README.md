@@ -3,8 +3,9 @@
 > **These are drafts for review by the Board and legal counsel. They are not in effect, and nobody should sign them yet.** They are kept in the repository for review and are
 > not published to the website.
 
-These drafts put into practice the custodial model in [Project Types](../project-governance/project-types.md): authors keep the copyright in their work, and the CDCF holds
-Foundation Projects in custody through licenses. Under the bylaws (Art. IV §6), the Board adopts the final text as Foundation policy.
+These drafts put into practice the custodial model proposed for [Project Types](../project-governance/project-types.md) in issue #83: authors keep the copyright in their
+work, and the CDCF holds Foundation Projects in custody through licenses. That model replaces the statement, still in Project Types until it is adopted, that the intellectual
+property of a Foundation Project belongs to the CDCF. These drafts assume it is adopted. Under the bylaws (Art. IV §6), the Board adopts the final text as Foundation policy.
 
 | Document                                              | Who signs                                                                          |
 | :---------------------------------------------------- | :--------------------------------------------------------------------------------- |

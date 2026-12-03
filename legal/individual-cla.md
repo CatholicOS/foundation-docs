@@ -36,7 +36,8 @@ entity making a Contribution and all other entities that control, are controlled
 the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii)
 ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
 
-**"Contribution"** means any original work of authorship, including any modifications or additions to an existing work, and including any existing work identified in Schedule A,
+**"Contribution"** means the code, documentation, data, or other works of authorship expressly identified in Schedule A of this Agreement as signed by You, which are
+Contributions upon Your signature without any further Submission, as well as any original work of authorship, including any modifications or additions to an existing work,
 that is intentionally Submitted by You to the Foundation for inclusion in, or documentation of, any of the projects, data repositories, or technical standards stewarded by the
 Foundation (the **"Work"**).
 
