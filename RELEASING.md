@@ -71,6 +71,10 @@ auto-increment the version tag.
 - If a section parent page does not yet exist in WordPress, it is
   automatically created as a child of the top-level `governance` page with
   the "Governance TOC" template.
+- Documents in `policies/` (the privacy policy) are published as top-level
+  pages with no parent, outside the governance tree, so they stay out of the
+  governance navigation. The website links them from its footer. Their slug is
+  the file name (`privacy-policy`).
 
 #### Stage 1b -- Stale page cleanup
 
@@ -141,8 +145,12 @@ The following documents are included in builds and deployments:
 | Research           | `research/trusted-data-infrastructure-catholic-ministry.md` |
 | Standards          | `standards/overview.md`                                     |
 | Standards          | `standards/committees.md`                                   |
+| Policies           | `policies/privacy-policy.md` (WordPress only)               |
 
-To add a new document, update the `DOCS` array in all three places:
+Documents in `policies/` are deployed to WordPress but are not part of the
+standalone HTML or combined PDF builds, which hold the governance documents.
+
+To add a new governance document, update the `DOCS` array in all three places:
 
 1. `.github/workflows/deploy-docs.yml` (lines 27-38 and 87-98)
 2. `scripts/build-standalone-html.sh` (lines 10-21)
