@@ -35,6 +35,7 @@ jobs:
             "project-governance/committees"
             "standards/overview"
             "standards/committees"
+            "policies/privacy-policy"
           )
 
           # Determine diff base
@@ -103,6 +104,7 @@ jobs:
         run: |
           # Document titles keyed by directory/basename
           declare -A DOC_TITLES=(
+            ["policies/privacy-policy"]="Privacy Policy"
             ["research/fragmented-catholic-digital-governance"]="Fragmented Catholic Digital Governance at Scale"
             ["research/governance-as-code-catholic-technology"]="Governance-as-Code for Catholic Technology Deployment"
             ["research/trusted-data-infrastructure-catholic-ministry"]="Trusted Data Infrastructure for Catholic Ministry"
@@ -115,7 +117,10 @@ jobs:
             ["standards/committees"]="CDCF Standards Committees"
           )
 
-          # Parent page slugs for each section
+          # Parent page slugs for each section. A section with no entry here
+          # (policies) is published as a top-level page, outside the
+          # governance tree, so it stays out of the governance navigation;
+          # the website links it from the footer.
           declare -A SECTION_PARENTS=(
             ["project-governance"]="project-governance"
             ["research"]="research"
@@ -157,15 +162,18 @@ jobs:
             else
               SLUG="$BASENAME"
             fi
-            PARENT_SLUG="${SECTION_PARENTS[$SECTION]}"
+            PARENT_SLUG="${SECTION_PARENTS[$SECTION]:-}"
 
             echo "Converting ${DOC}.md..."
             pandoc "${DOC}.md" --wrap=none -M section="$SECTION" --lua-filter=scripts/fix-internal-links.lua -f markdown -t html5 -o "${SLUG}.html"
 
             HTML_CONTENT=$(cat "${SLUG}.html")
 
-            # Resolve parent page ID (cached per section); create if missing
-            if [ -z "${PARENT_IDS[$PARENT_SLUG]+x}" ]; then
+            # Resolve parent page ID (cached per section); create if missing.
+            # Top-level pages have no parent.
+            if [ -z "$PARENT_SLUG" ]; then
+              :
+            elif [ -z "${PARENT_IDS[$PARENT_SLUG]+x}" ]; then
               PARENT_PAGE=$(curl -s \
                 -u "$WP_APP_USERNAME:$WP_APP_PASSWORD" \
                 "$WP_REST_URL/wp/v2/pages?slug=${PARENT_SLUG}&status=publish,draft")
@@ -199,7 +207,11 @@ jobs:
                 fi
               fi
             fi
-            PARENT_ID="${PARENT_IDS[$PARENT_SLUG]}"
+            if [ -z "$PARENT_SLUG" ]; then
+              PARENT_ID=0
+            else
+              PARENT_ID="${PARENT_IDS[$PARENT_SLUG]}"
+            fi
 
             echo "Deploying '${TITLE}' (slug: ${SLUG}, parent: ${PARENT_ID})..."
 
