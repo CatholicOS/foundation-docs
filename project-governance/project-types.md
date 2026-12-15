@@ -15,8 +15,24 @@ Foundation Projects are technology initiatives that have been formally submitted
 
 - **Vetting and governance.** Foundation Projects undergo the full two-gate evaluation process (Incubation and Graduation) defined in the
   [Project Vetting Criteria](./project-vetting-criteria.md) and the [Project Lifecycle](./lifecycle.md).
-- **Intellectual property.** Upon acceptance as an active (graduated) project, the intellectual property of a Foundation Project belongs to the CDCF itself. This ensures long-term
-  stewardship, continuity, and protection of the project on behalf of the Catholic community it serves.
+- **Intellectual property and custody.** The authors of a Foundation Project keep the copyright in their work. Upon graduation, they place the project in the custody of the CDCF,
+  which holds it for long-term stewardship, continuity, and protection on behalf of the Catholic community it serves. The CDCF does not take ownership of the code. Like the Apache
+  Software Foundation, the Linux Foundation, and the Eclipse Foundation, it holds the rights it needs through licenses and holds the project's name:
+  - **Contributor License Agreement (CLA).** Every maintainer, and every contributor whose work is merged, signs the CDCF Contributor License Agreement: an individual agreement, or
+    a corporate one for work contributed on behalf of an institution. The CLA grants the CDCF a perpetual, worldwide, royalty-free license to the contributor's copyright, and to
+    any of their patents that the contribution necessarily uses, so that the CDCF can distribute the project under open-source terms. It does not assign copyright: contributors
+    remain free to use their own work for any other purpose.
+  - **Project grant.** At graduation, the holders of the existing codebase grant the CDCF the same license over it, so that the code written before the project joined the CDCF is
+    covered as well as the code written after.
+  - **Name and marks.** The project's name and logo are assigned to the CDCF, which holds them for the project and licenses their use. This keeps the name of a vetted project from
+    being claimed by a fork that has not been vetted.
+
+  The Board sets the text of the CLA, the project grant, and the custodial terms (bylaws Art. IV §6).
+
+- **Joining the community.** Submitting a project is not a hand-over. The authors of a graduated project become its maintainers and form its Project Management Committee (PMC),
+  and the Foundation recognizes them as Affiliates (bylaws Art. III §2). With the maintainers of every other Foundation Project, they share responsibility for the stewardship of
+  all CDCF projects. Custody is what lets a project outlive its first authors: when they step away, the PMC and the CDCF name new maintainers, and the project's code, name, and
+  history stay with the commons.
 - **Hosting and distribution.** Foundation Projects are hosted under the CDCF's organisational infrastructure (e.g., [github.com/CatholicOS](https://github.com/CatholicOS)) and are
   distributed and endorsed by the Foundation.
 - **Ecclesial governance.** The CDCF is not a top-down bureaucracy, but neither is it an independent democratic body. The Foundation is participated and governed by Church
@@ -70,14 +86,16 @@ By recognising Community Projects, the CDCF:
 
 ## Comparison
 
-|                                | Foundation Projects                                        | Community Projects                |
-| :----------------------------- | :--------------------------------------------------------- | :-------------------------------- |
-| **Vetting**                    | Full two-gate process (Incubation → Graduation)            | None                              |
-| **Intellectual property**      | Belongs to the CDCF                                        | Remains with original developers  |
-| **Hosting**                    | Hosted by the CDCF                                         | Hosted independently              |
-| **Distribution & endorsement** | Distributed and endorsed by the CDCF                       | Not endorsed by the CDCF          |
-| **Governance**                 | PMC and CDCF governance structures, in ecclesial communion | Self-governed by maintainers      |
-| **CDCF role**                  | Steward and governing body                                 | Visibility and community building |
+|                                | Foundation Projects                                                  | Community Projects                |
+| :----------------------------- | :------------------------------------------------------------------- | :-------------------------------- |
+| **Vetting**                    | Full two-gate process (Incubation → Graduation)                      | None                              |
+| **Intellectual property**      | Authors keep copyright; licensed to the CDCF and held in its custody | Remains with original developers  |
+| **Name and marks**             | Held by the CDCF for the project                                     | Remain with original developers   |
+| **Maintainers**                | Form the PMC; recognized as CDCF Affiliates                          | Self-organized                    |
+| **Hosting**                    | Hosted by the CDCF                                                   | Hosted independently              |
+| **Distribution & endorsement** | Distributed and endorsed by the CDCF                                 | Not endorsed by the CDCF          |
+| **Governance**                 | PMC and CDCF governance structures, in ecclesial communion           | Self-governed by maintainers      |
+| **CDCF role**                  | Steward and governing body                                           | Visibility and community building |
 
 ---
 
