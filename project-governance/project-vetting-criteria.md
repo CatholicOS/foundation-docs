@@ -41,10 +41,10 @@ use cases, with tools that touch sensitive populations entering production witho
 
 This document establishes the requirements for any project seeking CDCF endorsement. Its foundational premise is practical and specific: **the humans inside a system determine
 whether the governance holds.** Policies, principles, and frameworks carry weight only when they are traceable to named individuals with real authority and real accountability. In
-Catholic institutional life, that premise has deep roots. The Church teaches that human intelligence is an essential aspect of being created in the image of God, and that
-technological innovation represents a participation in the divine act of creation.[^1] Because every design choice "expresses a vision of humanity," developers carry an obligation
-to build systems that "reflect justice, solidarity, and a genuine reverence for life."[^2] These criteria translate that obligation into an operational standard that developers,
-dioceses, and ecclesial advisors can apply consistently.
+Catholic institutional life, that premise has deep roots. The Church teaches that human intelligence is an essential aspect of being created in the image of God (_Antiqua et Nova_
+§1),[^1] and Pope Leo XIV adds that technological innovation "can be a form of participation in the divine act of creation."[^2] Because every design choice "expresses a vision of
+humanity," developers carry an obligation to build systems that "reflect justice, solidarity, and a genuine reverence for life."[^2] These criteria translate that obligation into
+an operational standard that developers, dioceses, and ecclesial advisors can apply consistently.
 
 The criteria are organized around two evaluation gates. **Gate 1** governs acceptance into incubation. **Gate 2** governs graduation to active CDCF project status. A project
 advances through Gate 2 only after satisfying Gate 1 in full.
@@ -72,9 +72,9 @@ bespoke requirements.
 
 **AI domain extension.** Certain AI applications fall outside the scope of CDCF endorsement regardless of technical quality. The doctrinal basis for these boundaries is precise.
 The Church distinguishes human intelligence (understood as a synthesis of _intellectus_ (the intuitive grasp of truth) and _ratio_ (discursive reasoning) belonging to a person
-composed of body and soul) from artificial statistical inference, which processes data without the capacity to think in any theologically meaningful sense.[^1] Because human beings
-are ordered by their nature to interpersonal communion, and because the sacraments are incarnational realities rooted in the unity of body and soul, AI systems are constitutively
-incapable of mediating sacramental grace or spiritual direction.
+composed of body and soul) from artificial statistical inference, which processes data without the capacity to think in any theologically meaningful sense (_Antiqua et Nova_ §§8,
+12–14).[^1] Because human beings are ordered by their nature to interpersonal communion (§18), and because the sacraments are incarnational realities rooted in the unity of body
+and soul (§17), AI systems are constitutively incapable of mediating sacramental grace or spiritual direction.
 
 The following AI applications are disqualifying:
 
@@ -96,9 +96,10 @@ Every consequential action or decision informed by the project must be attributa
 position, who carries responsibility for that output and who can be held to account by the persons affected. Accountability distributed across a committee without a named decision
 owner falls short of this criterion.
 
-The doctrinal grounding is unambiguous. Decision-making about the lives of persons "must always be left to the human person."[^1] As Pope Francis stated directly: "We would
-condemn humanity to a future without hope if we took away people's ability to make decisions about themselves and their lives, by dooming them to depend on the choices of machines."
-Maintaining proper human control over technology-mediated decisions is a binding moral requirement; "human dignity itself depends on it."[^1]
+The doctrinal grounding is unambiguous. Decision-making about the lives of persons "must always be left to the human person."[^francis-g7] As Pope Francis stated directly: "We
+would condemn humanity to a future without hope if we took away people's ability to make decisions about themselves and their lives, by dooming them to depend on the choices of
+machines."[^francis-g7] Maintaining proper human control over technology-mediated decisions is a binding moral requirement; "human dignity itself depends on it."[^francis-g7]
+_Antiqua et Nova_ quotes these passages in its notes 91 and 185.[^1]
 
 This requirement also operationalizes Canon 627 of the Code of Canon Law, which establishes that superiors must use councils with defined consent and counsel obligations, and that
 consequential authority is always tied to specific individuals operating within defined systems of consultation.[^4] In Catholic governance, authority is never an autonomous or
@@ -121,8 +122,9 @@ The submitter must provide technically accurate documentation of what the projec
 and where its operational boundaries lie. This documentation must be sufficient for an independent technical reviewer to assess the project's actual behavior without relying on
 vendor marketing materials.
 
-The Magisterium is explicit that the "inherent dignity of each human being and the fraternity that binds us together" must serve as the "indisputable criteria for evaluating new
-technologies before they are employed."[^1] Evaluation requires information. A project whose operation cannot be independently described cannot be evaluated against those criteria.
+The Magisterium is explicit that the "inherent dignity of each human being and the fraternity that binds us together" must "serve as indisputable criteria for evaluating" new
+technologies "before they are employed" (_Antiqua et Nova_ §50, quoting Pope Francis).[^1] Evaluation requires information. A project whose operation cannot be independently
+described cannot be evaluated against those criteria.
 
 **AI domain extension.** For AI tools that involve automated or algorithmically-assisted decision-making about people, including hiring, resource allocation, triage, content
 recommendation, and risk assessment, this criterion additionally requires:
@@ -180,7 +182,7 @@ systematically degrade outcomes for vulnerable populations accelerate exactly th
 **AI domain extension.** For AI tools, this criterion requires a documented subgroup performance analysis: evidence that the tool's accuracy, error rates, and outcomes have been
 examined across the specific populations it will affect, with particular attention to groups underrepresented in typical training datasets or carrying heightened vulnerability to
 algorithmic harm. The Magisterium defines algorithmic bias as "systematic and consistent errors in computer systems that may disproportionately prejudice certain groups in
-unintended ways."[^1]
+unintended ways" (_Antiqua et Nova_ §46, note 93).[^1]
 
 This criterion requires either documented subgroup performance analysis or an explicit acknowledgment of its absence paired with a concrete plan to obtain it. A submitter who has
 engaged these questions with rigor and documented both the evidence and the gaps satisfies this criterion.
@@ -268,8 +270,9 @@ exists to serve.
 These eight criteria are grounded in three bodies of teaching held in common across the CDCF community.
 
 **Human dignity and genuine human control.** _Antiqua et Nova_ (Dicastery for the Doctrine of the Faith, January 2025) insists that AI must remain under genuine human moral
-responsibility, distinguishes human intelligence from artificial statistical inference on anthropological and theological grounds, and establishes that "human dignity itself depends
-on" maintaining real human control over technology-mediated decisions.[^1] Criteria 2 and 6 operationalize this requirement at the level of institutional deployment.
+responsibility (§44), distinguishes human intelligence from artificial statistical inference on anthropological and theological grounds (§§8, 12–14), and recalls Pope Francis's
+words that "human dignity itself depends on" proper human control over the choices AI programs make (note 185).[^1] Criteria 2 and 6 operationalize this requirement at the level of
+institutional deployment.
 
 **Subsidiarity and accountable authority.** Canon 627 of the Code of Canon Law requires that decisions be made at the appropriate level of authority with identifiable human
 ownership.[^4] Canon 1609 establishes the pattern of collegiate deliberation, written conclusions, ordered discussion, and documented decision that grounds Criterion 6's governance
@@ -320,6 +323,10 @@ _Drafted in dialogue with U.S.A. C-DART 1 (Catholic Deep AI Research Team). Febr
     Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education, _Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human
     Intelligence_ (Vatican City: Dicastery for the Doctrine of the Faith, January 28, 2025),
     https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html.
+
+[^francis-g7]:
+    Pope Francis, "Address to the G7 Session on Artificial Intelligence," Borgo Egnazia (Puglia), June 14, 2024,
+    https://www.vatican.va/content/francesco/en/speeches/2024/june/documents/20240614-g7-intelligenza-artificiale.html.
 
 [^2]:
     Pope Leo XIV, "Message to Participants in the Builders AI Forum 2025," Vatican City, November 3, 2025,
