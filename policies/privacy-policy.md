@@ -85,7 +85,7 @@ We keep information only as long as its purpose needs, or as the law requires.
 | Accounts for signing in                             | Until you ask us to delete yours, or it is no longer needed |
 | Web server logs                                     | About 90 days (rotated weekly, 13 weeks kept)               |
 
-The site is served only over encrypted connections (HTTPS). Review discussions are visible only to council and Board members. Submission links are stored only in scrambled form. No
+The site is served only over encrypted connections (HTTPS). Review discussions in our review workspace are visible only to council and Board members. Submission links are stored only in scrambled form. No
 method of storage or transmission is completely secure, but we work to protect what you share with us.
 
 ## Your choices and rights
