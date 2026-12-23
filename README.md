@@ -114,6 +114,7 @@ project review.
 
 | Source                                                                                             | Issuing Body                                                                    | Year          |
 | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------ | :------------ |
+| _Magnifica Humanitas: On Safeguarding the Human Person in the Time of Artificial Intelligence_     | Pope Leo XIV (encyclical)                                                       | May 2026      |
 | _Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence_ | Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education | January 2025  |
 | _Joint Letter on Artificial Intelligence: Principles and Priorities_                               | United States Conference of Catholic Bishops                                    | June 2025     |
 | Address on AI and Care for Our Common Home                                                         | Pope Leo XIV                                                                    | December 2025 |
