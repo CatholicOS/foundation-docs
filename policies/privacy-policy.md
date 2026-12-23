@@ -4,9 +4,10 @@
 
 ## Who we are
 
-The Catholic Digital Commons Foundation ("the Foundation", "we") runs catholicdigitalcommons.org and its content system at cms.catholicdigitalcommons.org. We are a Texas nonprofit
-corporation organized for the charitable, educational and religious purposes described in Section 501(c)(3) of the U.S. Internal Revenue Code, at 2009 St Pierre Dr, Carrollton, TX
-75006, USA. Our application to the IRS for recognition of exemption under section 501(c)(3) is pending.
+Catholic Digital Commons, which operates under the registered assumed name Catholic Digital Commons Foundation ("the Foundation", "we"), runs catholicdigitalcommons.org and its
+content system at cms.catholicdigitalcommons.org. We are a Texas nonprofit corporation organized for the charitable, educational and religious purposes described in Section
+501(c)(3) of the U.S. Internal Revenue Code, at 2009 St Pierre Dr, Carrollton, TX 75006, USA. Our application to the IRS for recognition of exemption under section 501(c)(3) is
+pending.
 
 This policy explains what personal information the website collects, why, who else handles it, and the choices you have. It covers this website only. Our open-source projects, and
 the other sites that share our sign-in service, have their own terms.
@@ -125,5 +126,7 @@ yours. \[Where required, transfers rely on the providers' standard contractual c
 
 When we change this policy, we update the effective date at the top. If a change affects how we use information you have already given us, we will also say so on the site, and send
 a notice via email to donors and submitters.
+
+This policy is written in English. Versions in other languages are provided for convenience; if they differ, the English version applies.
 
 Questions or requests: \[privacy@catholicdigitalcommons.org\], or by mail to Catholic Digital Commons, 2009 St Pierre Dr, Carrollton, TX 75006, USA.
