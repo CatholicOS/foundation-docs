@@ -98,6 +98,7 @@ jobs:
         if: steps.changes.outputs.changed_docs != ''
         id: deploy
         env:
+          GH_TOKEN: ${{ github.token }}
           WP_REST_URL: ${{ vars.WP_REST_URL }}
           WP_APP_USERNAME: ${{ secrets.WP_APP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
@@ -165,7 +166,9 @@ jobs:
             PARENT_SLUG="${SECTION_PARENTS[$SECTION]:-}"
 
             echo "Converting ${DOC}.md..."
-            pandoc "${DOC}.md" --wrap=none -M section="$SECTION" --lua-filter=scripts/fix-internal-links.lua -f markdown -t html5 -o "${SLUG}.html"
+            # Fills in "[date of publication]" (the privacy policy's effective date)
+            scripts/fill-publication-date.sh "${DOC}.md" > "${SLUG}.dated.md"
+            pandoc "${SLUG}.dated.md" --wrap=none -M section="$SECTION" --lua-filter=scripts/fix-internal-links.lua -f markdown -t html5 -o "${SLUG}.html"
 
             HTML_CONTENT=$(cat "${SLUG}.html")
 

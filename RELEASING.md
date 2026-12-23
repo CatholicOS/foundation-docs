@@ -75,6 +75,11 @@ auto-increment the version tag.
   pages with no parent, outside the governance tree, so they stay out of the
   governance navigation. The website links them from its footer. Their slug is
   the file name (`privacy-policy`).
+- `scripts/fill-publication-date.sh` replaces `[date of publication]` in a
+  document, such as the privacy policy's effective date, with the date its
+  current text is first released. Leave the placeholder in the Markdown file.
+  Deploying the same text again keeps the first date; a changed text gets a
+  new one.
 
 #### Stage 1b -- Stale page cleanup
 
