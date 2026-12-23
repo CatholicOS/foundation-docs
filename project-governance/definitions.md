@@ -37,7 +37,8 @@ autonomy and authority (Art. IV §3).
 ## Project Stages
 
 - **Incubating:** A project that has been accepted by the Board at Gate 1, on the TAC's recommendation, but has not yet met all criteria for graduation.
-- **Active (Graduated):** A project that has satisfied all 8 vetting criteria and is recommended for wide-scale deployment.
+- **Active (Graduated):** A project that has satisfied all 8 vetting criteria and is recommended for wide-scale deployment. Its authors keep their copyright and place it in the
+  custody of the CDCF; its maintainers sign the CDCF Contributor License Agreement, form its PMC, and are recognized as Affiliates of the Foundation.
 - **Retired (Attic):** A project that is no longer maintained but remains available for reference.
 
 ## Technical & Canonical Terms
