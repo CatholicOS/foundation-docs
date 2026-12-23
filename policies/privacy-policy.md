@@ -12,7 +12,7 @@ pending.
 This policy explains what personal information the website collects, why, who else handles it, and the choices you have. It covers this website only. Our open-source projects, and
 the other sites that share our sign-in service, have their own terms.
 
-For any privacy question or request, write to \[privacy@catholicdigitalcommons.org\].
+For any privacy question or request, write to <privacy@catholicdigitalcommons.org>.
 
 ## Information we collect
 
@@ -104,7 +104,7 @@ only in scrambled form. No method of storage or transmission is completely secur
 
 ## Your choices and rights
 
-You can ask us to show you, correct, or delete the personal information we hold about you, or to stop using it. Write to \[privacy@catholicdigitalcommons.org\]; we answer within 30
+You can ask us to show you, correct, or delete the personal information we hold about you, or to stop using it. Write to <privacy@catholicdigitalcommons.org>; we answer within 30
 days. Where the law requires us to keep a record, such as a donation, we keep it but use it for nothing else.
 
 - **Monthly gifts:** change, pause or cancel at any time from the Donate page's "Manage your giving" link, which emails you a secure link to Stripe.
@@ -129,4 +129,4 @@ a notice via email to donors and submitters.
 
 This policy is written in English. Versions in other languages are provided for convenience; if they differ, the English version applies.
 
-Questions or requests: \[privacy@catholicdigitalcommons.org\], or by mail to Catholic Digital Commons, 2009 St Pierre Dr, Carrollton, TX 75006, USA.
+Questions or requests: <privacy@catholicdigitalcommons.org>, or by mail to Catholic Digital Commons, 2009 St Pierre Dr, Carrollton, TX 75006, USA.
