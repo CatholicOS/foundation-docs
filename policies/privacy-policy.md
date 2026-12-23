@@ -59,6 +59,10 @@ its users.
 | [Spamhaus](https://www.spamhaus.org/privacy-notice/) and [SpamCop](https://www.spamcop.net/)                                                                                                                                                      | Your IP address, when you submit a form                                                                                                                                | Checking it against public lists of known spam sources                                   |
 | [GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)                                                                                                                                                   | Nothing about you: our server asks GitHub for the programming languages of public project repositories                                                                 | Showing those languages on project pages                                                 |
 
+\[**AI tools in reviews.** Council and Board members may use AI tools, such as Claude ([Anthropic](https://www.anthropic.com/legal/privacy)), to help analyze the materials you
+submit: your project description, its repository, and your answers to reviewers' questions. We do not give these tools the name and email address you submit with. People, not AI
+tools, make every finding and vote.\]
+
 Our website, content system, email and sign-in service run on servers the Foundation manages, hosted by OVH, in France. Our sign-in service is shared with other Catholic
 open-source sites in our family (BibleKit, LiturgyKit, OntoKit), each of which has its own policy.
 
