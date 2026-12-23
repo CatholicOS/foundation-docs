@@ -12,6 +12,7 @@
 
 1. [Purpose and Rationale](#purpose-and-rationale)
    - [What the project provides and what the deploying institution does](#what-the-project-provides-and-what-the-deploying-institution-does)
+   - [Risk tiers](#risk-tiers)
 2. [Gate 1: Incubation Acceptance](#gate-1-incubation-acceptance)
    - [Criterion 1: Mission Alignment and Canonical Scope](#criterion-1-mission-alignment-and-canonical-scope)
    - [Criterion 2: Human Accountability Architecture](#criterion-2-human-accountability-architecture)
@@ -70,6 +71,35 @@ must tell an adopting institution to do; a project is not marked down because no
 | **C7** Data stewardship      | Document deployment, data handling, and every external service that receives user content                                            | Meet the data protection law that applies to it; confirm that each external provider's terms fit |
 
 **Hosted services.** A project that runs a service itself is also the deploying institution for that service, and meets both columns.
+
+### Risk tiers
+
+The criteria are proportionate to what a project could affect if it went wrong. Each project is assigned one tier, **Low**, **Moderate**, or **High**. The submitter proposes the
+tier and the reviewers confirm it. The gate record states the tier, the two fields below, and the reason. The tier is the higher of what the two fields indicate.
+
+| Field            | Low                                                     | Moderate                                                                                  | High                                                                                                                               |
+| :--------------- | :------------------------------------------------------ | :---------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- |
+| **Content type** | Developer tooling: no end-user content or personal data | Reference content (for example calendars, Scripture, Magisterial texts), or personal data | Sensitive personal data (health, student, sacramental, or financial records); decisions about persons; generated religious content |
+| **Autonomy**     | Informs a person, who decides                           | Recommends a course of action to a person, who decides                                    | Acts on a person, or presents generated content to one, without a human reviewing each output                                      |
+
+Autonomy concerns outputs that affect people. An automated build tool, or an API that returns published reference data, informs.
+
+**Minors.** Any tool that interacts with minors is High, whatever content it handles.
+
+**Changing a tier.** A project may argue in writing for a lower tier than the two fields indicate. The gate record keeps the argument and the reviewers' answer. A change in content
+type or autonomy means the tier is assessed again.
+
+Criteria 1 and 8 apply in full at every tier. So do the AI domain extensions, wherever a project uses AI. The tier sets how much the other criteria ask for, and a criterion is
+satisfied when the project meets what its tier asks. Each tier includes what the tier before it requires:
+
+| Criterion                     | Low                                                   | Moderate                                                                                                                           | High                                                                         |
+| :---------------------------- | :---------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| **C2** Accountability         | A named maintainer                                    | For reference content, a named editor and a published way to report and correct errors; otherwise, a human override                | The criterion in full                                                        |
+| **C3** Transparency           | Documentation of what the project does and its limits | For reference content, the source of the data and how its accuracy was checked; for personal data, what is processed and why       | The criterion in full                                                        |
+| **C4** Independent validation | Published tests that others can run                   | A check of the main claims by someone outside the project                                                                          | At least one form of validation listed in Criterion 4                        |
+| **C5** Vulnerable people      | Accessible tooling and documentation                  | A short written analysis of who could be excluded or harmed                                                                        | The criterion in full                                                        |
+| **C6** Deployment governance  | A short written statement of intended use             | The governance template, with fields that do not apply marked as such                                                              | The governance template in full, including escalation and appeal             |
+| **C7** Data stewardship       | Deployment documentation                              | For personal data, the data stewardship requirements; security policy and private vulnerability reporting are in place from Gate 1 | The criterion in full, with the requirements for each type of sensitive data |
 
 ---
 
@@ -180,8 +210,9 @@ Acceptable forms of independent validation include:
 Where such validation is pending, the submitter must disclose that explicitly and provide a concrete plan and timeline for obtaining it. A project in active pursuit of independent
 validation may be accepted into incubation with this criterion marked as a condition of graduation rather than a barrier to entry.
 
-The standard applied here is proportionate to stakes. A project that assists with internal scheduling carries different validation requirements than one that informs hiring
-decisions, student placement, or access to social services. The CDCF review process applies judgment accordingly.
+The validation required depends on the project's [risk tier](#risk-tiers). A project that assists with internal scheduling needs less than one that informs hiring decisions,
+student placement, or access to social services. At the Low tier, published tests that others can run are enough; at the Moderate and High tiers, the validation must be independent
+of the developer.
 
 ---
 
@@ -257,7 +288,7 @@ submitter. This includes technical documentation, user-facing guidance, and expl
 **The deployment test:** Could the director of technology at a diocesan schools office, working with their team and without access to the project's authors, deploy this project
 responsibly within 90 days?
 
-Data stewardship requirements are proportionate to the project's risk profile. Projects that handle personal data must meet the following requirements:
+Data stewardship requirements depend on the project's [risk tier](#risk-tiers). Projects that handle personal data must meet the following requirements:
 
 | Data Type                 | The project must document                                                                 | Examples of applicable norms                                                   |
 | :------------------------ | :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |

@@ -28,3 +28,5 @@ This document provides a shared vocabulary for the Catholic Digital Commons Foun
 - **Human Accountability Architecture:** A design requirement ensuring every consequential output is traceable to a named, responsible human being.
 - **Governance-as-Code:** The practice of expressing deployment policies as machine-readable, auditable specifications rather than static documents.
 - **Deploying Institution:** A parish, diocese, school, or other body that runs a CDCF project for its own use. It names the accountable people for its deployment.
+- **Risk Tier:** Low, Moderate, or High. It sets how much the vetting criteria ask of a project, based on its content type and its autonomy. See the
+  [vetting criteria](./project-vetting-criteria.md#risk-tiers).
