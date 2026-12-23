@@ -112,8 +112,8 @@ days. Where the law requires us to keep a record, such as a donation, we keep it
   device; if you sign in there again, they come back on unless you had turned the switch off.
 - **Blog comments:** manage or delete them through your Disqus account.
 
-If you live in the European Union, the United Kingdom or California, you have these rights under your local law (GDPR, UK GDPR, CCPA). In the EU or UK you may also complain to your
-data protection authority.
+We offer these choices to everyone, wherever you live. If you live in the European Union or the United Kingdom, you also have rights under your local law (GDPR, UK GDPR), and you
+may complain to your data protection authority.
 
 **Children.** The site is not directed to children under 13 (16 in the EU), and we do not knowingly collect their information. If you believe a child has given us information,
 contact us and we will delete it.
