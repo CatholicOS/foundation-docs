@@ -71,7 +71,8 @@ open-source sites in our family (BibleKit, LiturgyKit, OntoKit), each of which h
 
 ## Cookies
 
-Our own cookies are all functional: each makes a feature work, and none tracks you across sites. Stripe sets its own cookies on the pages where it appears, and Disqus only once you choose to show a blog post's comments.
+Our own cookies are all functional: each makes a feature work, and none tracks you across sites.
+Stripe sets its own cookies on the pages where it appears, and Disqus only once you choose to show a blog post's comments.
 
 | Cookie             | Set when                                  | Purpose                                                     | Lasts                             |
 | ------------------ | ----------------------------------------- | ----------------------------------------------------------- | --------------------------------- |
