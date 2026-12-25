@@ -56,7 +56,7 @@ its users.
 | Provider                                                                                        | What it receives                                                                                                                                                   | Why                                                                                                                                                                  |
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Stripe](https://stripe.com/privacy)                                                            | Everything you enter when donating, including payment details                                                                                                      | Processes donations and monthly gifts, and runs the page where you manage a monthly gift                                                                             |
-| [Disqus](https://disqus.com/privacy-policy/)                                                    | Your visit to a blog post, and anything you post there                                                                                                             | Blog comments; Disqus loads on blog posts and sets its own cookies                                                                                                   |
+| [Disqus](https://disqus.com/privacy-policy/)                                                    | That you opened a blog post's comments, and anything you post there                                                                                                | Blog comments; Disqus loads, and sets its own cookies, only when you choose to show them                                                                             |
 | A machine translation provider (an AI service, which may be outside the EU)                     | The text of content we publish or prepare for publication, and the title and description of projects submitted or referred to us, including those we do not accept | Translation into our languages. We never send the name and email address you enter in the form, or payment details. Ask us if you want to know the current provider. |
 | Your browser's push service, run by its maker (such as Google, Mozilla, Apple or Microsoft)     | Your device's push address and each notification, encrypted                                                                                                        | Delivers the notifications you turned on                                                                                                                             |
 | [Spamhaus](https://www.spamhaus.org/privacy-notice/) and [SpamCop](https://www.spamcop.net/)    | Your IP address, when you submit a form                                                                                                                            | Checking it against public lists of known spam sources                                                                                                               |
@@ -71,17 +71,19 @@ open-source sites in our family (BibleKit, LiturgyKit, OntoKit), each of which h
 
 ## Cookies
 
-Our own cookies are all functional: each makes a feature work, and none tracks you across sites. Stripe and Disqus set their own cookies on the pages where they appear.
+Our own cookies are all functional: each makes a feature work, and none tracks you across sites. Stripe sets its own cookies on the pages where it appears, and Disqus only once you choose to show a blog post's comments.
 
 | Cookie             | Set when                                  | Purpose                                                     | Lasts                             |
 | ------------------ | ----------------------------------------- | ----------------------------------------------------------- | --------------------------------- |
 | `NEXT_LOCALE`      | You visit or switch language              | Remembers your language                                     | Until you close the browser       |
 | `authjs.*`         | You sign in                               | Keeps you signed in, and protects the sign-in form          | Your session; sign-out removes it |
 | `cdcf_status_<id>` | You open the link from a submission email | Lets you follow your submission's review without an account | 180 days                          |
-| `cdcf_preview`     | An editor previews a draft                | Shows the draft to that editor only                         | Until the preview ends            |
+| `cdcf_preview`     | An editor or author previews a draft      | Shows the draft to that person only                         | Until the preview ends            |
 
 If you turn on phone notifications, your browser also keeps a few entries in its local storage, used only to keep them working on that device. One is a scrambled (hashed) form
 of your account identifier, which stays after you sign out, until you turn the switch off.
+
+If you write articles on the website, changes you have not saved yet are kept in your browser's local storage, on that device only, until you save or discard them.
 
 Blocking cookies does not stop you from reading the site. Signing in and following a submission need them.
 
