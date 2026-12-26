@@ -82,7 +82,7 @@ Stripe sets its own cookies on the pages where it appears.
 If you turn on phone notifications, your browser also keeps a few entries in its local storage, used only to keep them working on that device. One is a scrambled (hashed) form
 of your account identifier, which stays after you sign out, until you turn the switch off.
 
-If you write articles on the website, changes you have not saved yet are kept in your browser's local storage, on that device only, until you save or discard them.
+If you write articles or events on the website, changes you have not saved yet are kept in your browser's local storage, on that device only, until you save or discard them.
 
 Blocking cookies does not stop you from reading the site. Signing in and following a submission need them.
 
