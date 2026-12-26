@@ -125,6 +125,14 @@ project review.
 
 ---
 
+## Website Policies
+
+| Document                                          | Description                                                                                                  |
+| :------------------------------------------------ | :----------------------------------------------------------------------------------------------------------- |
+| [privacy-policy.md](./policies/privacy-policy.md) | Privacy policy for catholicdigitalcommons.org. Published as a top-level page, linked from the site's footer. |
+
+---
+
 ## Status
 
 All documents are working drafts under active development. Version numbers reflect public iteration. Contributions, challenges, and proposed revisions are welcome via pull request
