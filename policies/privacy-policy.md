@@ -22,6 +22,7 @@ We collect only what each activity needs. Browsing the site needs no account, an
 | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Browse the site                                               | Your IP address, browser type, the page requested and the time, in our web servers' standard logs. Your chosen language, in a cookie.                                          | Our servers                                                                                                                                                                      |
 | Donate                                                        | Your name, email address, card or bank details, billing address, amount, frequency (one-time or monthly), and any project you designate the gift for.                          | Card and bank details go only to Stripe; we never see or store them. We receive your name, email, amount and designation to send your acknowledgment, and keep the email record. |
+| Give by check, wire transfer or another way outside the site  | Your name, email address, postal address, and the amount, date and any designation of the gift.                                                                                | Our content system, where only administrators can see it.                                                                                                                        |
 | Ask for a link to manage your monthly gift                    | Your email address.                                                                                                                                                            | Used once to find your Stripe record and email you a link; we do not keep it.                                                                                                    |
 | Submit a project, or refer a community project or local group | Your name and email address, the details you enter about the project or group, a one-time email verification code, and your IP address.                                        | The submission and your name and email are kept in our content system. The code expires after 10 minutes. Your IP address is used only for spam checks (below).                  |
 | Follow a submission's review                                  | A private link token we email you, and any answers you send to reviewers' questions.                                                                                           | We store only a scrambled (hashed) form of the token. Your answers are kept with the review.                                                                                     |
@@ -96,26 +97,28 @@ Blocking cookies does not stop you from reading the site. Signing in and followi
 
 We keep information only as long as its purpose needs, or as the law requires.
 
-| Information                                         | Kept for                                                                                                                                       |
-| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Email verification codes                            | 10 minutes                                                                                                                                     |
-| Form rate-limit counters (tied to your IP address)  | 1 hour                                                                                                                                         |
-| Your submission status link                         | Until 90 days after the decision                                                                                                               |
-| Submissions and referrals, with your name and email | While the review and any resulting project listing last                                                                                        |
-| Donation records and acknowledgments                | 7 years, for tax and audit purposes                                                                                                            |
-| Accounts for signing in                             | Until you ask us to delete yours, or it is no longer needed                                                                                    |
-| Phone notification devices                          | Until you turn notifications off or sign out on that device. Devices that stop responding or renewing are removed automatically.               |
-| Published comments                                  | Until you or a moderator deletes them. If your account is deleted, your comments stay without your name, unless you ask us to delete them too. |
-| Rejected comments and spam                          | 30 days after the decision                                                                                                                     |
-| Web server logs                                     | About 90 days (rotated weekly, 13 weeks kept)                                                                                                  |
+| Information                                                                                               | Kept for                                                                                                                                       |
+| --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Email verification codes                                                                                  | 10 minutes                                                                                                                                     |
+| Form rate-limit counters (tied to your IP address)                                                        | 1 hour                                                                                                                                         |
+| Your submission status link                                                                               | Until 90 days after the decision                                                                                                               |
+| Submitted and referred projects and groups, with your name, council reviews, discussions and your answers | Permanently, as the record of our decisions, including for those we decline                                                                    |
+| Your email address in a submission or referral                                                            | While the project or group is listed; if we decline it, 2 years after the decision                                                             |
+| Donation records and acknowledgments, including gifts by check or wire transfer                           | 7 years, for tax and audit purposes                                                                                                            |
+| Accounts for signing in                                                                                   | Until you ask us to delete yours, or it is no longer needed                                                                                    |
+| Phone notification devices                                                                                | Until you turn notifications off or sign out on that device. Devices that stop responding or renewing are removed automatically.               |
+| Published comments                                                                                        | Until you or a moderator deletes them. If your account is deleted, your comments stay without your name, unless you ask us to delete them too. |
+| Rejected comments and spam                                                                                | 30 days after the decision                                                                                                                     |
+| Web server logs                                                                                           | About 90 days (rotated weekly, 13 weeks kept)                                                                                                  |
 
 The site is served only over encrypted connections (HTTPS). Review discussions in our review workspace are visible only to council and Board members. Submission links are stored
 only in scrambled form. No method of storage or transmission is completely secure, but we work to protect what you share with us.
 
 ## Your choices and rights
 
-You can ask us to show you, correct, or delete the personal information we hold about you, or to stop using it. Write to <privacy@catholicdigitalcommons.org>; we answer within 30
-days. Where the law requires us to keep a record, such as a donation, we keep it but use it for nothing else.
+You can ask us to show you, correct, or delete the personal information we hold about you, or to stop using it. Write to <privacy@catholicdigitalcommons.org>; we answer within
+30 days. Where the law requires us to keep a record, such as a donation, we keep it but use it for nothing else. We keep the record of our project reviews, but you can ask us
+to remove your personal details from it, and we decide each request as the law requires.
 
 - **Monthly gifts:** change, pause or cancel at any time from the Donate page's "Manage your giving" link, which emails you a secure link to Stripe.
 - **Your bio:** if you are a team member, sign in to edit it, or ask us to remove it.
@@ -130,7 +133,7 @@ may complain to your data protection authority.
 contact us and we will delete it.
 
 **International visitors.** Our servers are in France. Information you send us may be processed there and by the providers listed above, in countries whose laws may differ from
-yours. \[Where required, transfers rely on the providers' standard contractual clauses.\]
+yours.
 
 ## Changes and contact
 
