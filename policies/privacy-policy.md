@@ -28,6 +28,7 @@ We collect only what each activity needs. Browsing the site needs no account, an
 | Sign in (team members, reviewers)                             | Your name, email address, and the account identifier from our sign-in service.                                                                                                 | A basic account in our content system, linked to the sign-in service.                                                                                                            |
 | Turn on phone notifications (signed-in users)                 | The push address your browser creates for that device, the keys that encrypt messages to it, your language, and when the device last renewed and last received a notification. | Our content system, linked to your account, for up to 10 devices.                                                                                                                |
 | Edit your own team bio                                        | The bio text, title and LinkedIn and GitHub links you enter.                                                                                                                   | Published on the site, with translations.                                                                                                                                        |
+| Comment on an article (signed-in users)                       | Your comment, the time, its language, and the public name on your account.                                                                                                     | Published under the article, some only after approval. Stored in our content system, linked to your account; we store no email or IP address with it.                            |
 
 ## How we use it
 
@@ -37,8 +38,11 @@ We use your information only to do what you asked of us, to keep the site safe, 
 - **Submissions and referrals:** to verify your email address, let our councils and Board review the project, ask you questions, and tell you the decision. If a project is
   accepted, its description is published; your name and email are not.
 - **Signing in:** to let team members edit their own bio and council members take part in reviews.
-- **Phone notifications:** if you are signed in and turn them on, to tell you about new articles in your language; if you are an author, editor or administrator, about translations
-  that finish or fail; and if you are a council or Board member, about activity on the submissions and referrals under review. They are off until you turn them on, on each device.
+- **Phone notifications:** if you are signed in and turn them on, to tell you about new articles in your language, and about comments on your articles, comments waiting for
+  your approval, and replies to yours; if you are an author, editor or administrator, about translations that finish or fail; and if you are a council or Board member, about
+  activity on the submissions and referrals under review. They are off until you turn them on, on each device.
+- **Comments:** to publish what you write and tell people about replies. A first comment, one with several links, or one after spam waits for approval.
+  Until then only you, the article's author, and our editors and administrators can see it. Comments are not machine-translated.
 - **Security and spam prevention:** to limit repeated form submissions from one address, block known spam sources, and investigate abuse.
 - **Translation:** the site publishes in six languages. Public content, such as project descriptions and team bios, is machine-translated. When you submit or refer a project,
   its title and description are also machine-translated right away, so that all our council members can read them during the review (see Who else handles it). Before that, we
@@ -84,22 +88,26 @@ of your account identifier, which stays after you sign out, until you turn the s
 
 If you write articles or events on the website, changes you have not saved yet are kept in your browser's local storage, on that device only, until you save or discard them.
 
+A comment you have not posted yet is kept in your browser until you post it or close the tab.
+
 Blocking cookies does not stop you from reading the site. Signing in and following a submission need them.
 
 ## How long we keep it, and how we protect it
 
 We keep information only as long as its purpose needs, or as the law requires.
 
-| Information                                         | Kept for                                                                                                                         |
-| --------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Email verification codes                            | 10 minutes                                                                                                                       |
-| Form rate-limit counters (tied to your IP address)  | 1 hour                                                                                                                           |
-| Your submission status link                         | Until 90 days after the decision                                                                                                 |
-| Submissions and referrals, with your name and email | While the review and any resulting project listing last                                                                          |
-| Donation records and acknowledgments                | 7 years, for tax and audit purposes                                                                                              |
-| Accounts for signing in                             | Until you ask us to delete yours, or it is no longer needed                                                                      |
-| Phone notification devices                          | Until you turn notifications off or sign out on that device. Devices that stop responding or renewing are removed automatically. |
-| Web server logs                                     | About 90 days (rotated weekly, 13 weeks kept)                                                                                    |
+| Information                                         | Kept for                                                                                                                                       |
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Email verification codes                            | 10 minutes                                                                                                                                     |
+| Form rate-limit counters (tied to your IP address)  | 1 hour                                                                                                                                         |
+| Your submission status link                         | Until 90 days after the decision                                                                                                               |
+| Submissions and referrals, with your name and email | While the review and any resulting project listing last                                                                                        |
+| Donation records and acknowledgments                | 7 years, for tax and audit purposes                                                                                                            |
+| Accounts for signing in                             | Until you ask us to delete yours, or it is no longer needed                                                                                    |
+| Phone notification devices                          | Until you turn notifications off or sign out on that device. Devices that stop responding or renewing are removed automatically.               |
+| Published comments                                  | Until you or a moderator deletes them. If your account is deleted, your comments stay without your name, unless you ask us to delete them too. |
+| Rejected comments and spam                          | 30 days after the decision                                                                                                                     |
+| Web server logs                                     | About 90 days (rotated weekly, 13 weeks kept)                                                                                                  |
 
 The site is served only over encrypted connections (HTTPS). Review discussions in our review workspace are visible only to council and Board members. Submission links are stored
 only in scrambled form. No method of storage or transmission is completely secure, but we work to protect what you share with us.
@@ -111,6 +119,7 @@ days. Where the law requires us to keep a record, such as a donation, we keep it
 
 - **Monthly gifts:** change, pause or cancel at any time from the Donate page's "Manage your giving" link, which emails you a secure link to Stripe.
 - **Your bio:** if you are a team member, sign in to edit it, or ask us to remove it.
+- **Your comments:** delete your own comments at any time, under the article.
 - **Phone notifications:** turn them off at any time with the switch under the bell, on each device, or block them in your browser's settings. Signing out also stops them on that
   device; if you sign in there again, they come back on unless you had turned the switch off.
 
