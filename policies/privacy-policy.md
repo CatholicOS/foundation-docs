@@ -28,7 +28,6 @@ We collect only what each activity needs. Browsing the site needs no account, an
 | Sign in (team members, reviewers)                             | Your name, email address, and the account identifier from our sign-in service.                                                                                                 | A basic account in our content system, linked to the sign-in service.                                                                                                            |
 | Turn on phone notifications (signed-in users)                 | The push address your browser creates for that device, the keys that encrypt messages to it, your language, and when the device last renewed and last received a notification. | Our content system, linked to your account, for up to 10 devices.                                                                                                                |
 | Edit your own team bio                                        | The bio text, title and LinkedIn and GitHub links you enter.                                                                                                                   | Published on the site, with translations.                                                                                                                                        |
-| Comment on a blog post                                        | Whatever you give Disqus, the comment service we use.                                                                                                                          | Held by Disqus under [its own privacy policy](https://disqus.com/privacy-policy/), not by us.                                                                                    |
 
 ## How we use it
 
@@ -56,7 +55,6 @@ its users.
 | Provider                                                                                        | What it receives                                                                                                                                                   | Why                                                                                                                                                                  |
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Stripe](https://stripe.com/privacy)                                                            | Everything you enter when donating, including payment details                                                                                                      | Processes donations and monthly gifts, and runs the page where you manage a monthly gift                                                                             |
-| [Disqus](https://disqus.com/privacy-policy/)                                                    | That you opened a blog post's comments, and anything you post there                                                                                                | Blog comments; Disqus loads, and sets its own cookies, only when you choose to show them                                                                             |
 | A machine translation provider (an AI service, which may be outside the EU)                     | The text of content we publish or prepare for publication, and the title and description of projects submitted or referred to us, including those we do not accept | Translation into our languages. We never send the name and email address you enter in the form, or payment details. Ask us if you want to know the current provider. |
 | Your browser's push service, run by its maker (such as Google, Mozilla, Apple or Microsoft)     | Your device's push address and each notification, encrypted                                                                                                        | Delivers the notifications you turned on                                                                                                                             |
 | [Spamhaus](https://www.spamhaus.org/privacy-notice/) and [SpamCop](https://www.spamcop.net/)    | Your IP address, when you submit a form                                                                                                                            | Checking it against public lists of known spam sources                                                                                                               |
@@ -72,7 +70,7 @@ open-source sites in our family (BibleKit, LiturgyKit, OntoKit), each of which h
 ## Cookies
 
 Our own cookies are all functional: each makes a feature work, and none tracks you across sites.
-Stripe sets its own cookies on the pages where it appears, and Disqus only once you choose to show a blog post's comments.
+Stripe sets its own cookies on the pages where it appears.
 
 | Cookie             | Set when                                  | Purpose                                                     | Lasts                             |
 | ------------------ | ----------------------------------------- | ----------------------------------------------------------- | --------------------------------- |
@@ -115,7 +113,6 @@ days. Where the law requires us to keep a record, such as a donation, we keep it
 - **Your bio:** if you are a team member, sign in to edit it, or ask us to remove it.
 - **Phone notifications:** turn them off at any time with the switch under the bell, on each device, or block them in your browser's settings. Signing out also stops them on that
   device; if you sign in there again, they come back on unless you had turned the switch off.
-- **Blog comments:** manage or delete them through your Disqus account.
 
 We offer these choices to everyone, wherever you live. If you live in the European Union or the United Kingdom, you also have rights under your local law (GDPR, UK GDPR), and you
 may complain to your data protection authority.
