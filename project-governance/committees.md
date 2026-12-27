@@ -32,6 +32,17 @@ The highest level of oversight for the Catholic Digital Commons Foundation.
 Screens project proposals, reviews projects against the Gate 1 and Gate 2 criteria, and maintains the [CDCF Project Vetting Criteria](./project-vetting-criteria.md). It makes
 recommendations; the Board decides.
 
+### AI tools in reviews
+
+Reviewers may use AI tools to help analyze a submission. When they do:
+
+- **People decide.** A named reviewer checks every finding against the submission itself and answers for it. AI tools do not vote or make recommendations.
+- **Contact details stay out.** The submitter's name and email address are not given to an AI tool. The reviewer removes them from any text passed to it.
+- **Only approved tools.** The TAC keeps a list of the tools and account types that may be used. Their terms must exclude the material from model training.
+- **Use is disclosed.** Each review says which AI tools were used, and for what.
+
+The same rules apply to Ecclesial Advisory Council members and directors who use AI tools on a submission.
+
 ## 3. Ecclesial Advisory Council (EAC)
 
 Gives the Board non-binding ecclesial, theological, and canonical guidance (bylaws Art. VI). It may review major projects and initiatives, and advise on their doctrinal,
