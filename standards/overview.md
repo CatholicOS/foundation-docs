@@ -85,8 +85,9 @@ CDCF standards and CDCF projects are distinct but complementary:
 - **Standards** define shared data models, identifiers, and representations. They are reference specifications, not software.
 - **Projects** are software implementations that may adopt and implement CDCF standards.
 
-A project's adherence to relevant CDCF standards may be considered as part of the [vetting criteria](../project-governance/project-vetting-criteria.md) for Foundation Project
-status, particularly under Criterion 3 (Transparency of Scope and Operation) and Criterion 8 (Governance, Maintenance, and Subsidiarity Compatibility).
+Where a CDCF standard covers data that a project uses, Criterion 3 of the [vetting
+criteria](../project-governance/project-vetting-criteria.md#criterion-3-transparency-of-scope-and-operation) asks the project to use the standard's identifiers or to document why
+it does not.
 
 ---
 
