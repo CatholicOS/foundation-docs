@@ -11,6 +11,7 @@
 ## Table of Contents
 
 1. [Purpose and Rationale](#purpose-and-rationale)
+   - [What the project provides and what the deploying institution does](#what-the-project-provides-and-what-the-deploying-institution-does)
 2. [Gate 1: Incubation Acceptance](#gate-1-incubation-acceptance)
    - [Criterion 1: Mission Alignment and Canonical Scope](#criterion-1-mission-alignment-and-canonical-scope)
    - [Criterion 2: Human Accountability Architecture](#criterion-2-human-accountability-architecture)
@@ -54,6 +55,22 @@ advances through Gate 2 only after satisfying Gate 1 in full.
 | **Gate 1** | Incubation Acceptance       | C1 Mission Alignment · C2 Human Accountability · C3 Transparency · C4 Independent Validation · C5 Vulnerable Population Impact · C6 Deployment Governance | All six required                            |
 | **Gate 2** | Graduation to Active Status | C7 Documentation and Data Stewardship · C8 Governance and Subsidiarity                                                                                    | Both required; Gate 1 must remain satisfied |
 
+### What the project provides and what the deploying institution does
+
+One open-source project is deployed by many institutions, and each deployment has its own accountable people, its own population, and its own law. Criteria 2, 3, 5, 6, and 7
+therefore ask two different parties for two different things. The gates assess the **project** column. The **deploying institution** column states what the project's documentation
+must tell an adopting institution to do; a project is not marked down because no institution has done it yet.
+
+| Subject                      | The project must                                                                                                                     | The deploying institution must                                                                   |
+| :--------------------------- | :----------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------- |
+| **C2** Accountability        | Provide an audit trail, human override, human-review gates, and the information a reviewer needs in order to disagree with an output | Name the accountable person for its deployment; keep a record of overrides                       |
+| **C3** AI disclosure         | Build in a notice that tells people they are interacting with an AI system, and machine-readable marking of generated content        | Keep both switched on; disclose the generated content it publishes                               |
+| **C5** Vulnerable people     | Analyze impact and document known limits                                                                                             | Check those limits against the population it serves                                              |
+| **C6** Deployment governance | Ship a governance template containing the Criterion 6 fields                                                                         | Complete the template: authority level, escalation, review triggers, appeal                      |
+| **C7** Data stewardship      | Document deployment, data handling, and every external service that receives user content                                            | Meet the data protection law that applies to it; confirm that each external provider's terms fit |
+
+**Hosted services.** A project that runs a service itself is also the deploying institution for that service, and meets both columns.
+
 ---
 
 ## Gate 1: Incubation Acceptance
@@ -96,6 +113,11 @@ Every consequential action or decision informed by the project must be attributa
 position, who carries responsibility for that output and who can be held to account by the persons affected. Accountability distributed across a committee without a named decision
 owner falls short of this criterion.
 
+**Who does what.** The named person belongs to the institution that deploys the project, not to the project. The project meets this criterion by providing the means: an audit trail
+that links each consequential output to the person who acted on it, a human override, and review gates that a deployment cannot silently bypass. Override works only when the
+reviewer can see enough to disagree, so at the point of review the project shows the inputs, the basis for the output, and, where one exists, its confidence. The project also names
+its own maintainer, who answers for the software itself.
+
 The doctrinal grounding is unambiguous. Decision-making about the lives of persons "must always be left to the human person."[^1] As Pope Francis stated directly: "We would
 condemn humanity to a future without hope if we took away people's ability to make decisions about themselves and their lives, by dooming them to depend on the choices of machines."
 Maintaining proper human control over technology-mediated decisions is a binding moral requirement; "human dignity itself depends on it."[^1]
@@ -112,6 +134,7 @@ decisions about individuals.[^5]
 
 - Can a person affected by this project's output identify who made the decision and through what process?
 - Does the project's design make human override clear, documented, and reversible?
+- Does a reviewer see enough at the point of review to disagree with the output?
 
 ---
 
@@ -130,6 +153,9 @@ recommendation, and risk assessment, this criterion additionally requires:
 - Disclosure of training data sources and known distributional limitations
 - Documentation of any independent audits or evaluations conducted
 - Clear description of which decisions the tool makes autonomously and which require human review
+
+Any AI tool that interacts with people or generates content for them, whatever decisions it informs, also builds in a notice that people are interacting with an AI system, and
+machine-readable marking of the content it generates.
 
 The absence of this documentation signals that the submitter has work remaining before an informed deployment decision is possible. CDCF endorsement of an undocumented tool would
 expose Catholic institutions to the same opacity risks that produced systemic bias in the COMPAS criminal sentencing algorithm, where risk scores were found to be nearly twice as
@@ -162,7 +188,7 @@ decisions, student placement, or access to social services. The CDCF review proc
 ### Criterion 5: Impact on Vulnerable Populations
 
 The project must demonstrate that its impact has been examined with particular attention to the "preferential option for the poor" and those most vulnerable to technological
-exclusion or harm.
+exclusion or harm. The project analyzes the impact it can foresee and documents its known limits; each deploying institution checks those limits against the population it serves.
 
 Catholic institutions disproportionately serve populations that commercial technology development pipelines have historically underrepresented:
 
@@ -189,8 +215,9 @@ engaged these questions with rigor and documented both the evidence and the gaps
 
 ### Criterion 6: Deployment Governance Specification
 
-The submitter must specify the governance conditions under which the project will operate. This criterion addresses the consequential gap between a project that is technically
-sound in isolation and one that is responsibly deployed in an institutional context.
+The submitter must supply a written governance template that sets out the conditions under which the project is to be deployed. Each deploying institution completes the template
+for its own deployment. The project fills in what follows from its design, such as the points at which human review is needed, and marks the fields the institution must decide.
+This criterion addresses the consequential gap between a project that is technically sound in isolation and one that is responsibly deployed in an institutional context.
 
 **Required elements:**
 
@@ -210,8 +237,8 @@ This criterion draws on the governance-as-code design pattern, in which deployme
 that exist separately from the systems they govern. A mature implementation treats the gate decision itself as the primary artifact: a structured record assembling evidence,
 confidence levels, named ownership, identified gaps, and explicit rationale before any downstream commitment is made. The decision states are specific and bounded: **go,
 conditional-go, no-go, and defer**, each carrying distinct documentation requirements and escalation obligations. Full technical implementation at this level of rigor is
-aspirational rather than required at the incubation stage. What is required is that the governance specification exists as a written, reviewable document, and that the project's
-architecture is compatible with its enforcement as institutional capacity develops.
+aspirational rather than required at the incubation stage. What is required of the project is that the governance template exists as a written, reviewable document, and that the
+project's architecture is compatible with its enforcement as institutional capacity develops.
 
 ---
 
@@ -232,13 +259,20 @@ responsibly within 90 days?
 
 Data stewardship requirements are proportionate to the project's risk profile. Projects that handle personal data must meet the following requirements:
 
-| Data Type                 | Compliance Requirement                                                |
-| ------------------------- | --------------------------------------------------------------------- |
-| Health information        | HIPAA compliance; data minimization approach documented               |
-| Student records           | FERPA compliance; retention and deletion procedures specified         |
-| Sacramental data          | Diocesan data governance policies; access controls documented         |
-| Data pertaining to minors | Enhanced protections; explicit consent and breach response procedures |
-| Financial information     | Applicable state and federal law; audit trail requirements            |
+| Data Type                 | The project must document                                                                 | Examples of applicable norms                                                   |
+| :------------------------ | :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
+| Any personal data         | What is collected and why, where it is stored, who can access it, and how long it is kept | GDPR, UK GDPR, or other national data protection law; canon 220[^10]           |
+| Health information        | Data minimization approach and access controls                                            | HIPAA (United States); GDPR Art. 9 (European Union)                            |
+| Student records           | Retention and deletion procedures                                                         | FERPA (United States); national education and data protection law              |
+| Sacramental data          | Access controls                                                                           | Canon law, and the norms of the diocese and the bishops' conference            |
+| Data pertaining to minors | Enhanced protections; explicit consent and breach response procedures                     | National child protection and data protection law; diocesan safeguarding norms |
+| Financial information     | Audit trail                                                                               | Applicable national and local law                                              |
+
+The project documents how it handles each type of data so that an institution can comply. Which law applies, and whether a deployment complies with it, is for each deploying
+institution to determine. The norms listed are examples, not a complete list.
+
+**External services.** A project may send user content to an outside provider each time it runs, for example to a hosted AI model. The project documents every external service that
+receives user content, what is sent, and the provider's retention terms. The deploying institution confirms that those terms fit its own law and policy.
 
 **AI domain extension.** For AI tools, this criterion extends to training data governance. A tool trained on data from Catholic institutions carries an obligation to those
 institutions and to the populations they serve. The terms under which that data was used, and the terms under which it may be used in future model updates, must be disclosed and
@@ -256,6 +290,9 @@ subsidiarity. The Church's understanding of subsidiarity is precise on this poin
 common good, rather than a simple delegation of decisions to the lowest available level, and it ensures that no larger entity absorbs the legitimate initiative and responsibility
 of smaller ones.[^9] Local communities must be able to configure the project for their context, and that configuration capacity must be architecturally genuine, requiring no
 override of the project's core accountability, safety, or governance design in order to function.
+
+**Hosted projects.** This criterion does not exclude a project that offers a hosted service. A hosted project meets it when an institution can host the project itself from the
+published code and documentation, together with any data the project publishes.
 
 _Antiqua et Nova_ (§42) is explicit that the responsibility for managing technology wisely "pertains to every level of society, guided by the principle of subsidiarity."[^1] A
 project that functions only under conditions of centralized administration concentrates authority in ways that violate this principle and undermine the ecclesial structure the CDCF
@@ -346,3 +383,7 @@ _Drafted in dialogue with U.S.A. C-DART 1 (Catholic Deep AI Research Team). Febr
     https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib7-cann1501-1670_en.html.
 
 [^9]: _Catechism of the Catholic Church_, 2nd ed., §1894 (Vatican City: Libreria Editrice Vaticana, 1997), https://www.vatican.va/archive/ENG0015/_INDEX.HTM.
+
+[^10]:
+    _Code of Canon Law_, Canon 220 (Vatican City: Libreria Editrice Vaticana, 1983),
+    https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html.

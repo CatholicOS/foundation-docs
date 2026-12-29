@@ -54,3 +54,4 @@ autonomy and authority (Art. IV §3).
 - **Subsidiarity:** The principle that matters ought to be handled by the smallest, lowest, or least centralized competent authority.
 - **Human Accountability Architecture:** A design requirement ensuring every consequential output is traceable to a named, responsible human being.
 - **Governance-as-Code:** The practice of expressing deployment policies as machine-readable, auditable specifications rather than static documents.
+- **Deploying Institution:** A parish, diocese, school, or other body that runs a CDCF project for its own use. It names the accountable people for its deployment.
