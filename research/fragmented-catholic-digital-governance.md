@@ -24,8 +24,7 @@
 9. [Why the Timing Matters](#why-the-timing-matters)
 10. [Relationship to the CDCF](#relationship-to-the-cdcf)
 11. [Limits of This Review](#limits-of-this-review)
-12. [Corrections to the March 2026 Version](#corrections-to-the-march-2026-version)
-13. [Bibliography](#bibliography)
+12. [Bibliography](#bibliography)
 
 ---
 
@@ -335,28 +334,6 @@ exist. The comparison covers what the rules say. How they are applied would take
 
 This review found no shared record of tool evaluations and no clause in the ten texts accepting another diocese's review. Private sharing among superintendents or IT directors
 would be invisible to it. A published registry, or evidence that dioceses already rely on each other's reviews, would change the conclusion.
-
----
-
-## Corrections to the March 2026 Version
-
-| The first version said                                                                                        | What the check found                                                                                                                                       | Result                                                     |
-| :------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------- |
-| _Mensuram Bonam_ says subsidiarity distributes roles and power horizontally                                   | The source sentence is about solidarity (p. 20), and the cited link no longer works                                                                        | Corrected                                                  |
-| Pope Leo XIV demanded, in his Builders AI Forum message, that AI serve the common good                        | The words come from his address of December 5, 2025, where they form a question                                                                            | Corrected                                                  |
-| AI moved from prototype to viral adoption in about 60 days, citing RAND                                       | A full-text search of the cited 88-page RAND report found no such claim                                                                                    | Withdrawn                                                  |
-| Catholic institutions lag by 12 to 18 months; the window is 3 to 6 months; unwinding will take decades        | No source                                                                                                                                                  | Withdrawn                                                  |
-| Clinical AI tools are blocked or reconfigured at every diocesan line                                          | No source; CommonSpirit governs AI tools through one committee                                                                                             | Withdrawn                                                  |
-| Catholic Charities agencies cannot share AI tools or build on each other's work                               | No source; the network has a common guide                                                                                                                  | Withdrawn                                                  |
-| Three dioceses built in isolation, with structurally incompatible models                                      | Dioceses borrow text; the conflicts are on five questions                                                                                                  | Replaced                                                   |
-| Biloxi issued the first episcopal AI decree, a binding canonical instrument                                   | Priority was never tested. The decree promulgates a policy; the same bishop's decree on the health care directives cites canon 29 and names particular law | Priority withdrawn; canonical force left to canonists      |
-| Orange's structure dates from 2024 and includes the vicar general                                             | The guidebook is dated 2025, the school guidelines 2024–25, and the current council page lists no one under that title                                     | Corrected                                                  |
-| The Arlington article was titled "Catholic Schools Take Initiative in AI Challenge" and dated June 2025       | It is "Diocese takes initiative integrating AI in schools," August 28, 2025                                                                                | Corrected                                                  |
-| Hospitals must satisfy the FDA's software framework; federally funded U.S. institutions face Chinese AI rules | FDA device rules attach to the product; no basis was found for the second claim                                                                            | Replaced with rules that bind the institution using a tool |
-| 5,905 schools; 168 agencies                                                                                   | 5,829 schools in 2025–26; 169 agencies in the 2025 annual report                                                                                           | Updated                                                    |
-| The USCCB joint letter stops short of a shared operational standard                                           | Six committee chairmen wrote it to congressional leaders about federal policy                                                                              | Removed                                                    |
-| _Antiqua et Nova_ on autonomy, applied to Catholic institutions                                               | The passage (n. 55) concerns the responsibility of persons                                                                                                 | Removed                                                    |
-| "Shared canonical standard"                                                                                   | The CDCF's standards carry no canonical force                                                                                                              | Reworded                                                   |
 
 _Method note. This revision was researched and drafted with AI assistance (Claude, Anthropic) at the author's direction. The authors are responsible for their own sections._
 

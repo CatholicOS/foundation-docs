@@ -27,8 +27,7 @@
 12. [What Catholic Institutions Can Do Now](#what-catholic-institutions-can-do-now)
 13. [Relationship to the CDCF](#relationship-to-the-cdcf)
 14. [Limits of This Review](#limits-of-this-review)
-15. [Corrections to the March 2026 Version](#corrections-to-the-march-2026-version)
-16. [Bibliography](#bibliography)
+15. [Bibliography](#bibliography)
 
 ---
 
@@ -411,29 +410,6 @@ One web search found no Catholic institution that publicly describes enforcing i
 particular may be doing this privately. A diocese that already enforces its AI rules through settings, or a trial in which a record gate failed to catch ordinary lapses, would
 change this memo's conclusions.
 
----
-
-## Corrections to the March 2026 Version
-
-| The first version said                                                                                  | What the check found                                                                                                                             | Result                                             |
-| :------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------- |
-| Authors of two cited papers include Percy Liang, Diyi Yang, James Zou and others                        | None of those three appears on either paper; both author lists were wrong                                                                        | Corrected                                          |
-| 306 practitioners across 26 domains, with 68 percent of agents running ten or fewer steps               | 306 is the full survey. The 68 percent rests on 60 answers about deployed agents                                                                 | Corrected                                          |
-| Multi-agent failure research shows the importance of deterministic gates                                | The paper studies failures inside AI systems. It finds that explicit checks help and that superficial ones miss failures                         | Restated                                           |
-| AI governance frameworks share three gaps, one per law in a table                                       | The paper concerns AI companies' internal use of their own systems and maps all three gaps across all four frameworks. One of the four is a bill | Removed                                            |
-| EU AI Act duties for high-risk systems take effect in 2026 and create pressure on Catholic institutions | Those duties moved to December 2, 2027 and August 2, 2028.[^24] The memo's scope is the United States                                            | Removed                                            |
-| Canon 1609 requires deliberative processes to produce written conclusions, and the record implements it | The canon governs tribunal judges and keeps their conclusions secret                                                                             | Replaced with cann. 37, 50 and 51, as a comparison |
-| The USCCB warns that AI can be misused to undermine dignity and truth, so records should be immutable   | Six committee chairmen wrote to congressional leaders. The sentence concerns deepfakes and falsehoods (p. 2)[^25]                                | Removed                                            |
-| A failure caused by an outdated policy document is "documented in enterprise deployments"               | The source opens with an illustrative scenario. It has three authors, one was named, and the March text followed its wording too closely[^26]    | Removed                                            |
-| COMECE mandates internal control principles                                                             | The quotation is accurate. It comes from a statement of principles by COMECE's Commission on Ethics[^27]                                         | Removed                                            |
-| Pope Francis's address of February 28, 2020 is the source of "a point of reference for digital ethics"  | The words are in the _Rome Call_ document, and the sentence goes on to name the environment. The cited link returned an error                    | Removed                                            |
-| Gates belong in deployment pipelines and Kubernetes controllers                                         | The ten dioceses mainly use products built by others                                                                                             | Replaced with four points of enforcement           |
-| Three technical layers match the three levels of capacity Catholic organizations have                   | No source                                                                                                                                        | Withdrawn                                          |
-| Very few Catholic institutions have version-controlled governance schemas                               | No source                                                                                                                                        | Replaced with what was searched and found          |
-| One shared canonical schema would encode Church teaching for every diocese                              | Encoding is interpretation, which belongs to the competent authority. CDCF standards carry no canonical force                                    | Replaced with a shared format                      |
-| Governance records are immutable                                                                        | A correction has to be possible                                                                                                                  | Reworded as append-only                            |
-| Orange wrote a council charter                                                                          | The texts found are school guidelines and a guidebook                                                                                            | Corrected                                          |
-
 _Method note. This revision was researched and drafted with AI assistance (Claude, Anthropic) at the author's direction. The sample gate was written and run with the same
 assistance. Church sources were read on the Vatican website and cross-checked in Magisterium AI on December 22, 2026. The authors are responsible for their own sections._
 
@@ -536,19 +512,3 @@ Links for the revised sections were opened on December 22, 2026. Page numbers ar
 [^23]:
     "Vetting Criteria: Align Version Numbers, Add Evaluation Questions for C3–C8, Publish a Machine-Readable Form," issue 80, CatholicOS/foundation-docs,
     https://github.com/CatholicOS/foundation-docs/issues/80. The author has commented in support of the proposal.
-
-[^24]:
-    Regulation (EU) 2024/1689, art. 113, as amended by Regulation (EU) 2026/1744, consolidated text of July 27, 2026, European Commission AI Act Service Desk,
-    https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113.
-
-[^25]:
-    United States Conference of Catholic Bishops, _Joint Letter on Artificial Intelligence Principles and Priorities_, June 9, 2025,
-    https://www.usccb.org/resources/joint-letter-artificial-intelligence-principles-and-priorities.
-
-[^26]:
-    Jaswant Singh, Naresh Nayar, and Rick Hamilton, "Data Governance for AI Must Be Executable," _Jaswant's Substack_, March 4, 2026,
-    https://bagheljas.substack.com/p/data-governance-for-ai-must-be-execu.
-
-[^27]:
-    Commission on Ethics of COMECE, _A European Call for Responsibility: Ethical Demands for a Human-Centric Artificial Intelligence_, February 2, 2024, 2,
-    https://www.comece.eu/wp-content/uploads/sites/2/2024/02/Statement-01022024-COMECE-on-EU-AI-Act-EN.pdf.

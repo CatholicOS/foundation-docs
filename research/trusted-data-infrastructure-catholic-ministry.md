@@ -24,9 +24,8 @@
 9. [The CDCF Role Across Data Tiers](#the-cdcf-role-across-data-tiers)
 10. [Relationship to the CDCF](#relationship-to-the-cdcf)
 11. [Limits of This Review](#limits-of-this-review)
-12. [Corrections to the March 2026 Version](#corrections-to-the-march-2026-version)
-13. [Appendix: The Test in Python](#appendix-the-test-in-python)
-14. [Bibliography](#bibliography)
+12. [Appendix: The Test in Python](#appendix-the-test-in-python)
+13. [Bibliography](#bibliography)
 
 ---
 
@@ -437,30 +436,6 @@ One web search found no U.S. Catholic institution that publicly describes a synt
 
 Two things would change these conclusions. One is a synthetic file from a Catholic institution, published with attack results and small gaps for rare groups. The other is
 federal guidance that says how HIPAA's de-identification standard applies to synthetic data.
-
----
-
-## Corrections to the March 2026 Version
-
-| The first version said                                                                                                                               | What the check found                                                                                                                                   | Result                              |
-| :--------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------- |
-| No individual record from a real person is used to generate synthetic data, so none can be traced back                                               | True only of simulated data. Generators that learn from records can reveal people in them (NIST, p. 47)                                                | Withdrawn                           |
-| Synthetic data "crossed the production threshold in 2025"                                                                                            | No source                                                                                                                                              | Withdrawn                           |
-| NVIDIA's reason for buying Gretel was "explicit"                                                                                                     | NVIDIA declined to comment. The reasoning came from press reports                                                                                      | Withdrawn                           |
-| The TechCrunch article was written by Paresh Dave                                                                                                    | Its byline is Kyle Wiggers. It summarizes a report in _Wired_                                                                                          | Corrected                           |
-| The VA deployed MDClone nationally, with fidelity validated for clinical AI, and showed that synthetic data can meet federal governance requirements | The cited article announces a partnership and explains the method. It reports no validation. In 2022 the VA said it had no policies on using such data | Withdrawn                           |
-| Catholic school records are protected by FERPA                                                                                                       | Most are probably outside it, since the Department of Education says parochial schools generally receive no covered funds                              | Corrected                           |
-| Diocesan norms and pastoral trust are what protect social service records                                                                            | Federal and state rules also apply, depending on the program and funder                                                                                | Corrected                           |
-| Synthetic data avoids extended review by institutional review boards                                                                                 | Training a generator on identifiable records for research can itself need review                                                                       | Corrected                           |
-| No secular institution joins records on the same people across these domains                                                                         | Allegheny County does for several of them, and has published a synthetic version                                                                       | Withdrawn                           |
-| Catholic data is inaccessible for AI, and sharing agreements rarely scale                                                                            | Four Catholic systems contribute to a pool of more than 100 million de-identified records                                                              | Withdrawn                           |
-| Institutions can generate synthetic files separately and keep the cross-domain view                                                                  | Separate files lose the overlap                                                                                                                        | Withdrawn                           |
-| 5.6 million hospital admissions; 5,905 schools; 168 agencies                                                                                         | Nearly 4.5 million admissions; 5,829 schools; 169 agencies                                                                                             | Updated                             |
-| The three largest systems have more than 370 hospitals and $90 billion in revenue; central management of schools rose from 2.4 to 18 percent         | Left unchecked, because neither figure bears on the argument                                                                                           | Removed                             |
-| The bishops of Latin America called for AI to be evaluated in particular contexts                                                                    | Their document (§3.1) is reporting _Antiqua et Nova_, n. 110. The cited news article does not contain the point                                        | Now cited to its source             |
-| The USCCB teaches that AI should "supplement what human beings do"                                                                                   | The words are accurate. They come from a letter by six committee chairmen to congressional leaders                                                     | Removed                             |
-| Synthetic data carries out the preferential option for the poor                                                                                      | It describes small and unusual groups least accurately                                                                                                 | Withdrawn                           |
-| The CDCF should certify synthetic data                                                                                                               | Certification needs capacity the memo itself said the Foundation lacks                                                                                 | Replaced with a voluntary statement |
 
 _Method note. This revision was researched and drafted with AI assistance (Claude, Anthropic) at the author's direction. The test was written and run with the same assistance.
 Church sources were read on the Vatican website and cross-checked in Magisterium AI. The authors are responsible for their own sections._
