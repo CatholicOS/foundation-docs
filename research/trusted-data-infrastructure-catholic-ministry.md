@@ -5,7 +5,7 @@
 | **Document type** | Research memo                                                                                                                    |
 | **Authors**       | Mark Julius Banasihan, Member, Technical Advisory Council. Sections on ecclesial data and the data tiers by Fr. John R. D'Orazio |
 | **First version** | March 7, 2026, for U.S.A. C-DART 1 discussion. Broadened beyond AI in April 2026                                                 |
-| **This revision** | December 23, 2026. Synthetic data sections rewritten; ecclesial data sections carried over, with Tier 1 updated to match         |
+| **This revision** | December 30, 2026. Synthetic data sections rewritten; ecclesial data sections carried over, with Tier 1 updated to match         |
 | **Status**        | Working draft. The authors' research; it records no decision of the Technical Advisory Council                                   |
 | **Relationship**  | Supplementary research underlying [CDCF Project Vetting Criteria v0.2](../project-governance/project-vetting-criteria.md)        |
 
@@ -44,10 +44,10 @@ schemes, producing fragmentation where the Church's own unity demands coherence.
 Both data domains require trusted infrastructure: governance frameworks, validation standards, and interoperability protocols that allow Catholic institutions to steward their data
 responsibly, exchange it where appropriate, and build technology that serves their missions.
 
-The March 2026 version of this memo said synthetic data resolves the tension between using sensitive records and protecting the people in them. The evidence supports something
-smaller. Synthetic files are useful for testing software, training staff and trying out an analysis. When a result will affect a person, the work needs real records under real
-safeguards. This memo gives a way to tell those situations apart and a one-page statement to ask for before accepting a synthetic file. It then sets out how the data that
-belongs to the whole Church can become a genuine commons.
+Synthetic data seems to resolve the tension between using sensitive records and protecting the people in them. The evidence supports something smaller. Synthetic files are
+useful for testing software, training staff and trying out an analysis. When a result will affect a person, the work needs real records under real safeguards. This memo gives a
+way to tell those situations apart and a one-page statement to ask for before accepting a synthetic file. It then sets out how the data that belongs to the whole Church can
+become a genuine commons.
 
 ---
 
@@ -70,24 +70,23 @@ frameworks developed collaboratively by Church institutions with the assistance 
 The scale is large. The Catholic Health Association counts 647 Catholic hospitals, with nearly 4.5 million admissions and nearly 19 million emergency visits in a year.[^1]
 There are 5,829 Catholic schools with 1,674,907 students,[^2] and 169 Catholic Charities agencies serving more than 16 million people.[^3]
 
-The March version called this data inaccessible for AI work and said that sharing agreements rarely scale. Catholic health care shows otherwise. Four Catholic systems (Bon
-Secours Mercy Health, CommonSpirit, Providence and Trinity Health) were among the 30 members of Truveta in 2024. Truveta is a for-profit company that had gathered more than 100
-million de-identified patient records and sells researchers access to them.[^4] SSM Health announced in 2021 that it would share de-identified records from 5 million patients
-with Saint Louis University researchers.[^5]
+Some of this data is already shared for research. Four Catholic systems (Bon Secours Mercy Health, CommonSpirit, Providence and Trinity Health) were among the 30 members of
+Truveta in 2024. Truveta is a for-profit company that had gathered more than 100 million de-identified patient records and sells researchers access to them.[^4] SSM Health
+announced in 2021 that it would share de-identified records from 5 million patients with Saint Louis University researchers.[^5]
 
 So the choice is wider than synthetic data or nothing. De-identified records, shared counts, and analysis run inside the holder's own system are all established routes, and
 each raises the questions of purpose, permission and benefit discussed below.
 
 ### Which Rules Apply
 
-| Holder                             | Rule                                                                                                                                                                                                                                                                                                                                                    | What it means for a synthetic copy                                                                                                                                                 |
-| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Hospital or clinic**             | HIPAA lets a covered entity use patient information to create de-identified data.[^6] The result must meet one of two methods: removal of 18 listed identifiers with no known way left to identify the person, or an expert's documented finding that the risk of identification is very small.[^7]                                                     | The standard never mentions synthetic data. A file learned from patient records has to meet it like any other                                                                      |
-| **Elementary or secondary school** | FERPA applies to schools that receive U.S. Department of Education funds. The Department says private and parochial schools at this level generally receive none and are generally outside it.[^8]                                                                                                                                                      | The March version called these records FERPA-protected. Many Catholic schools rely on state law, contracts and their own policies, and should check before promising families more |
-| **Social service agency**          | Rules follow the program and the funder. Grantees under the Violence Against Women Act, for example, may not disclose individual information collected through their services, "regardless of whether the information has been encoded, encrypted, hashed, or otherwise protected," outside narrow exceptions such as the client's written consent.[^9] | Ask counsel before such records are used to train anything                                                                                                                         |
-| **Parish**                         | The pastor is to keep the parish registers out of the hands of outsiders (can. 535 §4; CCEO can. 296 §4).[^10]                                                                                                                                                                                                                                          | See the next section                                                                                                                                                               |
+| Holder                             | Rule                                                                                                                                                                                                                                                                                                                                                    | What it means for a synthetic copy                                                                                                                                     |
+| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Hospital or clinic**             | HIPAA lets a covered entity use patient information to create de-identified data.[^6] The result must meet one of two methods: removal of 18 listed identifiers with no known way left to identify the person, or an expert's documented finding that the risk of identification is very small.[^7]                                                     | The standard never mentions synthetic data. A file learned from patient records has to meet it like any other                                                          |
+| **Elementary or secondary school** | FERPA applies to schools that receive U.S. Department of Education funds. The Department says private and parochial schools at this level generally receive none and are generally outside it.[^8]                                                                                                                                                      | FERPA may give families no protection here. Many Catholic schools rely on state law, contracts and their own policies, and should check before promising families more |
+| **Social service agency**          | Rules follow the program and the funder. Grantees under the Violence Against Women Act, for example, may not disclose individual information collected through their services, "regardless of whether the information has been encoded, encrypted, hashed, or otherwise protected," outside narrow exceptions such as the client's written consent.[^9] | Ask counsel before such records are used to train anything                                                                                                             |
+| **Parish**                         | The pastor is to keep the parish registers out of the hands of outsiders (can. 535 §4; CCEO can. 296 §4).[^10]                                                                                                                                                                                                                                          | See the next section                                                                                                                                                   |
 
-**Research review still applies.** The March version said synthetic data would avoid delay at institutional review boards. Under the federal research rule, using identifiable
+**Research review still applies.** Making synthetic data can itself need review by an institutional review board. Under the federal research rule, using identifiable
 private information about living people for research involves human subjects.[^11] Training a generator on patient files for a research project is that kind of use, so the
 board should hear about it before the training starts.
 
@@ -140,8 +139,8 @@ The word covers files with very different origins, and the origin decides what a
 Synthea, an open-source patient simulator, belongs to the first kind. It accepts only public information and health statistics as inputs. Its authors recommend it for software,
 teaching and other nonclinical work, and send clinical discovery back to real records.[^13]
 
-The March version said that no real person's record is used to generate a synthetic one. That holds for the first row alone. In the other two, a model studies real records and
-then writes new ones, so everyone in the original file has been used, whether or not anyone can be found in the copy.
+Only the first row is made without any real person's record. In the other two, a model studies real records and then writes new ones, so everyone in the original file has been
+used, whether or not anyone can be found in the copy.
 
 ### What the Privacy Evidence Shows
 
@@ -165,16 +164,16 @@ that file.
 In a Catholic setting an outlier is a person with a story: the one Tagalog-speaking family in a rural school, the patient with a rare diagnosis, the client whose combination of
 needs nobody else has.
 
-**Adoption is weaker evidence than it looks.** The March version pointed to two signals. NVIDIA was reported to have bought the synthetic data company Gretel for more than its
-last valuation of $320 million, with terms undisclosed.[^20] That shows commercial interest. The Veterans Health Administration did begin generating synthetic data with the
-vendor MDClone.[^21] In May 2022, though, the Department of Veterans Affairs wrote that it had a platform and "no policies in place regarding the use of that data."[^22]
-Neither example settles whether a synthetic file is safe to share.
+**Adoption is weaker evidence than it looks.** Two signals suggest momentum. NVIDIA was reported to have bought the synthetic data company Gretel for more than its last
+valuation of $320 million, with terms undisclosed.[^20] That shows commercial interest. The Veterans Health Administration did begin generating synthetic data with the vendor
+MDClone.[^21] In May 2022, though, the Department of Veterans Affairs wrote that it had a platform and "no policies in place regarding the use of that data."[^22] Neither
+example settles whether a synthetic file is safe to share.
 
 ### What Gets Lost First
 
-The closest precedent for the March proposal is public. Allegheny County, Pennsylvania, joins records from child welfare, behavioral health, aging, homelessness and other
-programs, and its human services department serves one in five residents a year. In 2023 the Urban Institute and the county published a fully synthetic version of the 2021 file
-and reported how well it worked.[^23]
+The closest public precedent is in Allegheny County, Pennsylvania. The county joins records from child welfare, behavioral health, aging, homelessness and other programs, and
+its human services department serves one in five residents a year. In 2023 the Urban Institute and the county published a fully synthetic version of the 2021 file and reported
+how well it worked.[^23]
 
 For pairs of services that at least 0.5 percent of people received, the median gap between the synthetic and real counts was 5.2 percent. For rarer pairs it was 34.4 percent
 (p. 21). To protect people, the team also left out geography, sexual orientation and veteran status. It described its privacy checks and withheld their results from the public
@@ -193,12 +192,12 @@ poor one. Still, when a family's needs fall into a rare combination, that family
 
 ### The Overlap Problem
 
-The March version rested on two ideas. Catholic institutions see the same families in hospitals, schools, Catholic Charities agencies and parishes, which it called a view no
-secular institution has. Each institution would then generate its own synthetic file and share only that.
+One tempting design rests on two ideas. Catholic institutions see the same families in hospitals, schools, Catholic Charities agencies and parishes, a view that can look unique
+to the Church. Each institution could then generate its own synthetic file and share only that.
 
-Allegheny County answers the first claim, since a secular agency already joins several of these domains. The second idea undoes the first. When a hospital and a school each
-make their own synthetic file, a synthetic family in one has no counterpart in the other. Learning how many families use both means joining the real records first, which is the
-step the design was meant to avoid.
+The view is less rare than it looks, since Allegheny County, a secular agency, already joins several of these domains. The second idea undoes the first. When a hospital and a
+school each make their own synthetic file, a synthetic family in one has no counterpart in the other. Learning how many families use both means joining the real records first,
+which is the step the design was meant to avoid.
 
 A small test shows both problems. Its code is in the [appendix](#appendix-the-test-in-python). It uses 10,000 invented people and four invented institutions.
 
@@ -235,8 +234,8 @@ context that matters most is the purpose.
 | Help one person                                 | That person's real record                                   | Follow the law and the person's wishes                                 |
 
 Cost belongs in the decision. Urban Institute staff spent more than 250 hours on the Allegheny file. They considered building a tool that would turn any uploaded dataset into a
-synthetic one and dropped the idea as infeasible, because each file has to be shaped to its use (p. 30).[^23] The March version imagined ready-made synthetic tools for parishes
-and small agencies. That report gives no support for it.
+synthetic one and dropped the idea as infeasible, because each file has to be shaped to its use (p. 30).[^23] The report is a caution against expecting ready-made tools for
+parishes and small agencies.
 
 ### A One-Page Statement for Any Synthetic File
 
@@ -256,9 +255,9 @@ An institution that offers a synthetic file, or accepts one, can ask for eight a
 Differential privacy makes the privacy test easier to pass and leaves it necessary. The 2025 consensus study advises testing those files too, unless the setting is close to
 zero.[^18]
 
-The March version proposed that the CDCF certify synthetic data. It also noted that the Foundation lacks the legal authority and technical capacity to run data infrastructure.
-Certifying someone else's privacy claim would call for much of that capacity. A shared, voluntary format asks less and helps sooner, and it follows the principle of the
-companion memos: share the evidence and keep the decision local.
+The CDCF could go further and certify synthetic data. The Foundation lacks the legal authority and technical capacity to run data infrastructure, and certifying someone else's
+privacy claim would call for much of that capacity. A shared, voluntary format asks less and helps sooner, and it follows the principle of the companion memos: share the
+evidence and keep the decision local.
 
 ---
 

@@ -5,7 +5,7 @@
 | **Document type** | Research memo                                                                                                                                                                                                                          |
 | **Authors**       | Mark Julius Banasihan, Member, Technical Advisory Council. Sections on the Rome Call and on standards compliance by Fr. John R. D'Orazio                                                                                               |
 | **First version** | March 7, 2026, for U.S.A. C-DART 1 discussion. Broadened beyond AI in April 2026                                                                                                                                                       |
-| **This revision** | December 23, 2026. AI policy sections rewritten; Rome Call and standards sections carried over                                                                                                                                         |
+| **This revision** | December 30, 2026. AI policy sections rewritten; Rome Call and standards sections carried over                                                                                                                                         |
 | **Status**        | Working draft. The authors' research; it records no decision of the Technical Advisory Council                                                                                                                                         |
 | **Relationship**  | Supplementary research underlying [CDCF Project Vetting Criteria v0.2](../project-governance/project-vetting-criteria.md). Companion to [Fragmented Catholic Digital Governance at Scale](./fragmented-catholic-digital-governance.md) |
 
@@ -35,11 +35,10 @@
 
 Every employee can read a diocesan AI policy, the software it governs cannot, and so each rule holds only as long as someone remembers it.
 
-The March 2026 version of this memo proposed to close that gap by turning Catholic AI policy into gates that software enforces. Sorting ten actual rules from four diocesan
-texts supports a narrower proposal. Software can enforce some of the rules. It can keep proof that others were followed. The rest ask for honesty, attention or moral judgment,
-and only a person can supply those.
+One way to close that gap is to turn Catholic AI policy into gates that software enforces. Sorting ten actual rules from four diocesan texts shows how far that can go. Software
+can enforce some of the rules. It can keep proof that others were followed. The rest ask for honesty, attention or moral judgment, and only a person can supply those.
 
-The version of the idea that survives has three parts: encode what can be checked, record what was decided, and leave judgment with a named person.
+The proposal has three parts: encode what can be checked, record what was decided, and leave judgment with a named person.
 
 The same idea has a second use, and it is the easier of the two. Whether a file follows a published data format is exactly the kind of question software can settle.
 For **standards compliance**, governance-as-code verifies that projects conform to CDCF data standards — the shared identifiers and representations for liturgical celebrations,
@@ -91,9 +90,8 @@ is the main reason to say in writing which rules the software leaves to them.
 
 ## Where a Rule Can Be Enforced
 
-The March version placed its gates in software deployment pipelines, the automated steps a development team uses to release a program. That fits an organization that writes
-software. The ten diocesan texts mainly govern products that other companies build and run, such as Copilot, Gemini and MagicSchool. A diocese has no hand in the pipeline that
-ships them.
+One place for a gate is the software deployment pipeline, the automated steps a development team uses to release a program. That fits an organization that writes software. The
+ten diocesan texts mainly govern products that other companies build and run, such as Copilot, Gemini and MagicSchool. A diocese has no hand in the pipeline that ships them.
 
 It does have a hand in other places.
 
@@ -212,7 +210,7 @@ AI Risk Management Framework is open for comment until February 8, 2027.[^13]
 
 _Magnifica Humanitas_, Pope Leo XIV's encyclical dated May 15, 2026, names a danger this design shares. It warns that those who control AI can impose their own moral vision,
 which then becomes the "invisible infrastructure" of these systems, and it asks that ethical frameworks be open to discussion and to shared standards of social justice (n.
-107).[^14] The March version of this memo offered nearly the same thing as a benefit: governance that becomes part of the infrastructure.
+107).[^14] Governance-as-code makes governance part of the infrastructure, so the warning applies to it directly.
 
 The warning goes further. A technical tool carries choices in what it measures, what it ignores and how it classifies people (n. 104). The exclusion of vulnerable people can
 hide behind an appearance of neutrality, where it is hard to contest (n. 103). A gate is a technical tool. It measures some things and ignores others, and to the person it
@@ -248,10 +246,10 @@ Civil lawyers have studied the same problem. A 2021 New Zealand report on writin
 law requires and should stay subordinate to the text (p. 3). It also found that a rule calling for discretion can still be modeled if the model leaves a space where a person
 decides (p. 48).[^17]
 
-This changes the proposal for a shared baseline. The March version imagined one national schema encoding _Antiqua et Nova_, the U.S. bishops' principles and the _Ethical and
-Religious Directives_, which each diocese would adopt and extend. That would put the CDCF, or its programmers, in the position of interpreting all three. A smaller shared layer
-avoids the problem. The shared part would be the format: which fields a record has and which checks can be run on it. Each diocese would supply its own rules, approve the way
-they are encoded, and correct the code whenever it departs from the text.
+This limits what a shared baseline should be. One national schema could encode _Antiqua et Nova_, the U.S. bishops' principles and the _Ethical and Religious Directives_, for
+each diocese to adopt and extend. That would put the CDCF, or its programmers, in the position of interpreting all three. A smaller shared layer avoids the problem. The shared
+part would be the format: which fields a record has and which checks can be run on it. Each diocese would supply its own rules, approve the way they are encoded, and correct
+the code whenever it departs from the text.
 
 Each encoded requirement cites the canon, document or determination it implements, and is labeled as the CDCF's reference encoding, open to correction by the competent
 authority. The CDCF would maintain the format in collaboration with Church institutions, Catholic universities and ecclesiastical faculties, and learned societies, as its
@@ -263,8 +261,7 @@ The companion memo arrives at the same place from another direction: share the e
 
 ## The Gate Decision Record
 
-The March version called the decision record the most important part of the design, and that judgment holds up. The record is what remains useful when the software is replaced
-or was never bought.
+The decision record is the most important part of the design. It is what remains useful when the software is replaced or was never bought.
 
 It would hold the fields in the example above: the tool and its version, the approved uses, the evidence, the reasons, the person who decided, any conditions and their dates,
 the route of appeal and the next review date. Four outcomes cover the choices.
@@ -276,8 +273,8 @@ the route of appeal and the next review date. Four outcomes cover the choices.
 | **No-go**          | Declined                     | Which requirement failed, and what would change the answer |
 | **Defer**          | Sent to a higher authority   | Who will decide, and why it was sent                       |
 
-**Corrections stay visible.** The March version called the record immutable. A more accurate word is append-only: a correction is added and the original remains readable. The
-record should hold no personal information about students, patients or parishioners, so that nothing in it needs to be erased.
+**Corrections stay visible.** The record is append-only: a correction is added and the original remains readable. The record should hold no personal information about students,
+patients or parishioners, so that nothing in it needs to be erased.
 
 **Civil law asks for similar records.** Colorado's SB 26-189 applies to covered decisions made on or after January 1, 2027, in areas such as education, employment and health
 care. Institutions that use covered systems must keep records for at least three years after a decision, and the statute gives version identifiers and change logs as examples
@@ -285,13 +282,13 @@ care. Institutions that use covered systems must keep records for at least three
 rule: security policies and required assessments must be documented and kept for six years.[^19] Whether either applies to a given Catholic institution is a question for
 counsel.
 
-**Canon law offers a comparison.** The March version grounded the record in canon 1609. That canon governs judges deliberating in a church tribunal, and it requires each
-judge's written conclusions to be kept secret (§2), so it is a poor model for a record meant to be read. The canons on administrative acts come closer. Such an act, when it
-concerns the Church's public order (the external forum), must be put in writing (can. 37). Before issuing a decree, an authority should gather the necessary information and, as
-far as possible, hear those whose rights could be harmed (can. 50), and a decree that decides something is to be written, with at least a summary of its reasons (can. 51).[^16]
-The Eastern Code has parallels, and one adds an idea worth borrowing: reasons that would cause harm if made public go into a confidential book, which is shown on request to
-whoever hears an appeal (CCEO can. 1519 §2). Those canons bind Church authorities issuing decrees. A CDCF record carries no canonical force, and whether any canon should be
-cited as its ground belongs to the Ecclesial Advisory Council.
+**Canon law offers a comparison.** Canon 1609 is one place to look. It governs judges deliberating in a church tribunal. It requires each judge's
+written conclusions to be kept secret (§2), so it is a poor model for a record meant to be read. The canons on administrative acts come closer. Such an act, when it concerns
+the Church's public order (the external forum), must be put in writing (can. 37). Before issuing a decree, an authority should gather the necessary information and, as far as
+possible, hear those whose rights could be harmed (can. 50), and a decree that decides something is to be written, with at least a summary of its reasons (can. 51).[^16] The
+Eastern Code has parallels, and one adds an idea worth borrowing: reasons that would cause harm if made public go into a confidential book, which is shown on request to whoever
+hears an appeal (CCEO can. 1519 §2). Those canons bind Church authorities issuing decrees. A CDCF record carries no canonical force, and whether any canon should be cited as
+its ground belongs to the Ecclesial Advisory Council.
 
 **The decision should stay close to the work.** DORA, a long-running Google research program on software teams, found that approval by an outside board was associated with
 worse delivery performance, and it found no evidence that such approval was associated with fewer failed changes. It recommends review by peers, supported by automated

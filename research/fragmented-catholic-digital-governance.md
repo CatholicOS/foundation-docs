@@ -5,7 +5,7 @@
 | **Document type** | Research memo                                                                                                                |
 | **Authors**       | Mark Julius Banasihan, Member, Technical Advisory Council. Sections on shared digital infrastructure by Fr. John R. D'Orazio |
 | **First version** | March 7, 2026, for U.S.A. C-DART 1 discussion. Broadened beyond AI in April 2026                                             |
-| **This revision** | December 23, 2026. AI sections rewritten; digital infrastructure sections carried over                                       |
+| **This revision** | December 30, 2026. AI sections rewritten; digital infrastructure sections carried over                                       |
 | **Status**        | Working draft. The authors' research; it records no decision of the Technical Advisory Council                               |
 | **Relationship**  | Supplementary research underlying [CDCF Project Vetting Criteria v0.2](../project-governance/project-vetting-criteria.md)    |
 
@@ -33,19 +33,18 @@
 Catholic institutions are building and choosing technology separately: dioceses vet the same AI tools with no shared record of what each has learned, and software projects describe
 the same liturgy, Scripture and Church structures in data models that do not match.
 
-This memo looks at both cases. The first is AI governance, rewritten in December 2026 after the published rules of ten U.S. dioceses were read side by side. The second is the
-shared digital infrastructure of the Church, which reaches well beyond AI.
+This memo looks at both cases. The first is AI governance, studied through the published rules of ten U.S. dioceses. The second is the shared digital infrastructure of the
+Church, which reaches well beyond AI.
 
-The March 2026 version called diocesan AI rules incompatible and said each had been written in isolation. The texts support a narrower claim. The principles largely agree. Eight of
-the ten texts share a source or near-identical sentences with another. The rules conflict on five ordinary questions, and the reviews behind approved tools are repeated and
-unpublished.
+On AI, the principles largely agree. Eight of the ten texts share a source or near-identical sentences with another. The rules conflict on five ordinary questions, and the
+reviews behind approved tools are repeated and unpublished.
 
 ---
 
 ## What Ten Dioceses Have Published
 
-This revision compares the published AI rules of ten U.S. dioceses and archdioceses. Three appeared in the first version, and a web search on December 22, 2026 found the other
-seven. All ten texts were read for this revision.
+This memo compares the published AI rules of ten U.S. dioceses and archdioceses. Three were known at the outset, and a web search on December 22, 2026 found the other seven.
+All ten texts were read.
 
 | Diocese                         | Text                                                        | Date                                                | Who approves a tool                                                            |
 | :------------------------------ | :---------------------------------------------------------- | :-------------------------------------------------- | :----------------------------------------------------------------------------- |
@@ -108,11 +107,11 @@ is that one product can be reviewed many times inside a single diocese. No sourc
 | **Schools**         | 5,829 schools and 1,674,907 students in 2025–26[^14]                     | A voluntary university framework; a USCCB clearinghouse is a stated hope     | The diocese, the school, or both |
 | **Social services** | 169 Catholic Charities agencies serving more than 16 million people[^15] | A voluntary ethics guide from Catholic Charities USA                         | Each agency                      |
 
-**Health care.** The first version said a clinical AI tool is blocked or reconfigured each time it crosses a diocesan line. It cited no source, and the evidence found for this
-revision points the other way: CommonSpirit evaluates AI tools through one enterprise committee.[^13] Catholic health care also has a working way to share a norm across
-dioceses. The U.S. Conference of Catholic Bishops (USCCB) approved the seventh edition of the _Ethical and Religious Directives_ on November 12, 2025.[^16] The bishop of Biloxi
-made it particular law in his diocese on December 1,[^17] and it was promulgated in all six Minnesota dioceses on February 11, 2026.[^18] The directives mention AI in a single
-footnote, which says that technology cannot replace the relationship between patient and professional (n. 17). The channel is open, and so far it carries one footnote about AI.
+**Health care.** A health system that crosses diocesan lines can still review a tool once: CommonSpirit evaluates AI tools through one enterprise committee.[^13] Catholic
+health care also has a working way to share a norm across dioceses. The U.S. Conference of Catholic Bishops (USCCB) approved the seventh edition of the _Ethical and Religious
+Directives_ on November 12, 2025.[^16] The bishop of Biloxi made it particular law in his diocese on December 1,[^17] and it was promulgated in all six Minnesota dioceses on
+February 11, 2026.[^18] The directives mention AI in a single footnote, which says that technology cannot replace the relationship between patient and professional (n. 17). The
+channel is open, and so far it carries one footnote about AI.
 
 Fifteen days after adopting the national directives, Biloxi's bishop signed the decree promulgating an AI policy written for his own diocese.
 
@@ -209,8 +208,8 @@ writing their own rules are exercising that responsibility.
 
 _Magnifica Humanitas_, Pope Leo XIV's encyclical dated May 15, 2026, supplies the other half. Subsidiarity cut off from solidarity becomes, in its words, "merely the protection
 of particular interests" (n. 73).[^24] _Mensuram Bonam_ describes how solidarity works in practice: it spreads roles and power horizontally, so that every level answers to the
-others for the common good (p. 20).[^25] The first version of this memo attached that description to subsidiarity. The source says solidarity, and the correction sharpens the
-argument. This memo's inference is that a diocese can hold the authority proper to it and still owe its neighbors what it learned in reaching a decision.
+others for the common good (p. 20).[^25] This memo's inference is that a diocese can hold the authority proper to it and still owe its neighbors what it learned in reaching a
+decision.
 
 The CDCF is designed to help meet that requirement: preserving local authority while establishing the mutual accountability that isolated local action cannot provide. It does
 so through voluntary standards and non-binding guidance that institutions choose to adopt, not through any canonical authority of its own.
@@ -326,8 +325,8 @@ and interoperability of the digital infrastructure those tools operate on.
 The December 2026 source check covered the AI sections. The sections on shared digital infrastructure carry over the Foundation's earlier text, in a new order, and were not
 rechecked.
 
-The sample is three dioceses carried over from the first version and seven that a search found. The National Catholic Educational Association counts 176 dioceses with Catholic
-schools, so this sample supports no estimate of how many dioceses have AI rules or how fast the number is growing. Search results also favor recent documents.
+The sample is three dioceses known at the outset and seven that a search found. The National Catholic Educational Association counts 176 dioceses with Catholic schools, so this
+sample supports no estimate of how many dioceses have AI rules or how fast the number is growing. Search results also favor recent documents.
 
 Five documents were read as posted by a school or another outside site: Arlington's, Birmingham's, Orange's school guidelines and both of Philadelphia's. Newer versions may
 exist. The comparison covers what the rules say. How they are applied would take interviews and records.
